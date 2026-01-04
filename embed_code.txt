@@ -1,0 +1,13 @@
+Video URL:
+https://spe3cial222.github.io/player/?list=https://raw.githubusercontent.com/spe3cial222/3883416934ac45ce/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://spe3cial222.github.io/player/?list=https://raw.githubusercontent.com/spe3cial222/3883416934ac45ce/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/m5YTJc73/Toonworld4all-I-Left-My-A-Rank-Party-to-Help-My-Former-Students-Reach-the-Dungeon-Depths-S01-E01-10.jpg
+
+Subtitles:
+  - eng (English Signs): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/33ab62d4ba49461d_eng_0.ass
+  - eng (English Dubtitle): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/8d912c37afe04bf7_eng_1.ass
+  - eng (English): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/ca1c22f3c7199fdc_eng_2.ass

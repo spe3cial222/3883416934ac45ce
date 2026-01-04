@@ -1,0 +1,658 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: Default-2,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.6,0,2,20,20,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:01.00,0:00:02.84,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:04.76,0:00:06.01,Default-2,,0,0,0,,{\b1}[chains rattling]{\b0}
+Dialogue: 1,0:00:11.18,0:00:13.06,Default-2,,0,0,0,,{\b1}At last, the evil\Nis sealed away.{\b0}
+Dialogue: 1,0:00:13.14,0:00:14.31,Default-2,,0,0,0,,{\b1}That should put an end\Nto the culling{\b0}
+Dialogue: 1,0:00:14.39,0:00:15.81,Default-2,,0,0,0,,{\b1}for the time being.{\b0}
+Dialogue: 1,0:00:15.89,0:00:18.06,Default-2,,0,0,0,,{\b1}But it's only a temporary fix.{\b0}
+Dialogue: 1,0:00:18.56,0:00:20.90,Default-2,,0,0,0,,{\b1}Unless the Demon King\Nis defeated for good,{\b0}
+Dialogue: 1,0:00:20.98,0:00:22.56,Default-2,,0,0,0,,{\b1}the world will eventually\Nbe devoured{\b0}
+Dialogue: 1,0:00:22.65,0:00:24.61,Default-2,,0,0,0,,{\b1}by the reverse dungeon Tenebre.{\b0}
+Dialogue: 1,0:00:25.11,0:00:26.78,Default-2,,0,0,0,,{\b1}Just like my nephew's\Nhomeland was.{\b0}
+Dialogue: 1,0:00:26.86,0:00:27.86,Default-2,,0,0,0,,{\b1}Hm.{\b0}
+Dialogue: 1,0:00:27.95,0:00:29.07,Default-2,,0,0,0,,{\b1}Uh.{\b0}
+Dialogue: 1,0:00:30.20,0:00:31.78,Default-2,,0,0,0,,{\b1}You should not be discouraged.{\b0}
+Dialogue: 1,0:00:31.87,0:00:32.87,Default-2,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:00:32.95,0:00:34.70,Default-2,,0,0,0,,{\b1}I certainly don't feel upset.{\b0}
+Dialogue: 1,0:00:34.79,0:00:37.04,Default-2,,0,0,0,,{\b1}In fact, I'm overflowing\Nwith hope.{\b0}
+Dialogue: 1,0:00:37.79,0:00:40.92,Default-2,,0,0,0,,{\b1}One day, somebody brave\Nwill finish what we started.{\b0}
+Dialogue: 1,0:00:41.00,0:00:42.54,Default-2,,0,0,0,,{\b1}They will save the world.{\b0}
+Dialogue: 1,0:00:43.00,0:00:45.25,Default-2,,0,0,0,,{\b1}We must have faith\Nthat a future hero{\b0}
+Dialogue: 1,0:00:45.34,0:00:46.34,Default-2,,0,0,0,,{\b1}will be our savior.{\b0}
+Dialogue: 1,0:00:46.42,0:00:47.80,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:47.88,0:00:49.30,Default-2,,0,0,0,,{\b1}Physical Enchantment!{\b0}
+Dialogue: 1,0:00:49.38,0:00:52.80,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:00:52.89,0:00:54.68,Default-2,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:00:55.85,0:00:57.60,Default-2,,0,0,0,,{\b1}Scroll of Light Shield\Nprotect us!{\b0}
+Dialogue: 1,0:00:58.06,0:00:59.48,Default-2,,0,0,0,,{\b1}SCROLL OF\NLIGHT SHIELD{\b0}
+Dialogue: 1,0:00:59.56,0:01:01.02,Default-2,,0,0,0,,{\b1}[BOTH]\NBurn, raging hellfire.{\b0}
+Dialogue: 1,0:01:01.10,0:01:03.65,Default-2,,0,0,0,,{\b1}Reduce these minions\Nof evil to ash!{\b0}
+Dialogue: 1,0:01:04.40,0:01:06.19,Default-2,,0,0,0,,{\b1}This is Grade Three Magic.{\b0}
+Dialogue: 1,0:01:06.28,0:01:07.86,Default-2,,0,0,0,,{\b1}Jet Fire!{\b0}
+Dialogue: 1,0:01:07.94,0:01:09.57,Default-2,,0,0,0,,{\b1}[fire roaring]{\b0}
+Dialogue: 1,0:01:09.65,0:01:12.41,Default-2,,0,0,0,,{\b1}Enchant Weapon\Nwith a Flame Scratch!{\b0}
+Dialogue: 1,0:01:12.49,0:01:14.41,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:14.49,0:01:15.87,Default-2,,0,0,0,,{\b1}You're finished!{\b0}
+Dialogue: 1,0:01:15.95,0:01:18.00,Default-2,,0,0,0,,{\b1}[power yell]{\b0}
+Dialogue: 1,0:01:21.08,0:01:24.13,Default-2,,0,0,0,,{\b1}[GATO] The A-rank party\NThunder Pike does it again!{\b0}
+Dialogue: 1,0:01:24.21,0:01:26.80,Default-2,,0,0,0,,{\b1}They had no problem\Nslaying the Hydra.{\b0}
+Dialogue: 1,0:01:26.88,0:01:28.92,Default-2,,0,0,0,,{\b1}Sure, they're incredible\Nindividually,{\b0}
+Dialogue: 1,0:01:29.01,0:01:30.01,Default-2,,0,0,0,,{\b1}but it's their teamwork{\b0}
+Dialogue: 1,0:01:30.09,0:01:32.05,Default-2,,0,0,0,,{\b1}that makes this party\Na God-tier group!{\b0}
+Dialogue: 1,0:01:32.13,0:01:33.18,Default-2,,0,0,0,,{\b1}These stunners totally{\b0}
+Dialogue: 1,0:01:33.26,0:01:35.26,Default-2,,0,0,0,,{\b1}-live up to their A-rank\Nstatus. -Yay!{\b0}
+Dialogue: 1,0:01:35.35,0:01:36.39,Default-2,,0,0,0,,{\b1}[GATO]\NAnd did we mentioning{\b0}
+Dialogue: 1,0:01:36.47,0:01:39.06,Default-2,,0,0,0,,{\b1}that their livestream\Nhad over a million viewers!{\b0}
+Dialogue: 1,0:01:39.14,0:01:41.81,Default-2,,0,0,0,,{\b1}Those are the kinda\Nnumbers adventurers dream of!{\b0}
+Dialogue: 1,0:01:41.89,0:01:42.90,Default-2,,0,0,0,,{\b1}[SHO]\NI can't wait to see{\b0}
+Dialogue: 1,0:01:42.98,0:01:44.90,Default-2,,0,0,0,,{\b1}what this red-hot party\Ndoes next!{\b0}
+Dialogue: 1,0:01:44.98,0:01:46.82,Default-2,,0,0,0,,{\b1}Thunder Pike is the coolest!{\b0}
+Dialogue: 1,0:01:46.90,0:01:49.44,Default-2,,0,0,0,,{\b1}We gotta keep training\Nso we can get to their level.{\b0}
+Dialogue: 1,0:01:49.53,0:01:51.15,Default-2,,0,0,0,,{\b1}-Simon is such a dreamboat!\N-[cheering]{\b0}
+Dialogue: 1,0:01:51.24,0:01:53.36,Default-2,,0,0,0,,{\b1}[CROWD] [chanting]\NThunder Pike! Thunder Pike!{\b0}
+Dialogue: 1,0:01:53.45,0:01:56.16,Default-2,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:01:57.08,0:01:59.20,Default-2,,0,0,0,,{\b1}[thuds]\NI have an announcement.{\b0}
+Dialogue: 1,0:01:59.29,0:02:02.00,Default-2,,0,0,0,,{\b1}I am hereby resigning\Nas a member of Thunder Pike.{\b0}
+Dialogue: 1,0:02:02.46,0:02:03.37,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:02:03.46,0:02:05.29,Default-2,,0,0,0,,{\b1}And why in the would\Nyou do that, Yuke?{\b0}
+Dialogue: 1,0:02:05.38,0:02:06.54,Default-2,,0,0,0,,{\b1}Are you stupid?{\b0}
+Dialogue: 1,0:02:06.63,0:02:09.30,Default-2,,0,0,0,,{\b1}I told you I'm not being\Nfairly compensated.{\b0}
+Dialogue: 1,0:02:09.38,0:02:10.63,Default-2,,0,0,0,,{\b1}You barely pay me.{\b0}
+Dialogue: 1,0:02:11.34,0:02:13.51,Default-2,,0,0,0,,{\b1}Look at my measly\Ncut from today's quest.{\b0}
+Dialogue: 1,0:02:13.59,0:02:14.84,Default-2,,0,0,0,,{\b1}I'm gonna drown in debt.{\b0}
+Dialogue: 1,0:02:14.93,0:02:17.26,Default-2,,0,0,0,,{\b1}So you say,\Nbut individual party members{\b0}
+Dialogue: 1,0:02:17.35,0:02:19.22,Default-2,,0,0,0,,{\b1}should be paid based on merit.{\b0}
+Dialogue: 1,0:02:19.31,0:02:21.14,Default-2,,0,0,0,,{\b1}It's only proper that\Nthe largest shares{\b0}
+Dialogue: 1,0:02:21.23,0:02:22.85,Default-2,,0,0,0,,{\b1}go to those\Nwho contribute the most.{\b0}
+Dialogue: 1,0:02:22.94,0:02:24.23,Default-2,,0,0,0,,{\b1}WARRIOR\NBARRY SCORE: A-RANK{\b0}
+Dialogue: 1,0:02:24.31,0:02:25.73,Default-2,,0,0,0,,{\b1}You don't even fight\Non quests,{\b0}
+Dialogue: 1,0:02:25.81,0:02:27.02,Default-2,,0,0,0,,{\b1}you just hang back and burn{\b0}
+Dialogue: 1,0:02:27.11,0:02:28.40,Default-2,,0,0,0,,{\b1}through our item inventory.{\b0}
+Dialogue: 1,0:02:28.48,0:02:29.86,Default-2,,0,0,0,,{\b1}That's how you see me?{\b0}
+Dialogue: 1,0:02:29.94,0:02:31.36,Default-2,,0,0,0,,{\b1}[BARRY] In fact,\Nyou should be grateful{\b0}
+Dialogue: 1,0:02:31.44,0:02:33.15,Default-2,,0,0,0,,{\b1}we toss any coins at ya.{\b0}
+Dialogue: 1,0:02:33.24,0:02:35.45,Default-2,,0,0,0,,{\b1}You are skilled\Nat setting up livestreams.{\b0}
+Dialogue: 1,0:02:35.53,0:02:36.87,Default-2,,0,0,0,,{\b1}But ya don't do much else.{\b0}
+Dialogue: 1,0:02:36.95,0:02:38.53,Default-2,,0,0,0,,{\b1}-[YUKE] Seriously?\N-Cheer up.{\b0}
+Dialogue: 1,0:02:38.62,0:02:40.12,Default-2,,0,0,0,,{\b1}I can't use\Nstreaming artifact,{\b0}
+Dialogue: 1,0:02:40.20,0:02:41.66,Default-2,,0,0,0,,{\b1}so pat yourself on the back.{\b0}
+Dialogue: 1,0:02:41.75,0:02:44.00,Default-2,,0,0,0,,{\b1}If you want better pay,\Nthat's no problem.{\b0}
+Dialogue: 1,0:02:44.08,0:02:46.00,Default-2,,0,0,0,,{\b1}You simply have to start\Npulling more of your weight{\b0}
+Dialogue: 1,0:02:46.08,0:02:47.38,Default-2,,0,0,0,,{\b1}when we're on a quest.{\b0}
+Dialogue: 1,0:02:47.46,0:02:50.17,Default-2,,0,0,0,,{\b1}I'm not some freeloader\Nwho's riding your coattails.{\b0}
+Dialogue: 1,0:02:50.25,0:02:52.05,Default-2,,0,0,0,,{\b1}You realize I give you\Nmore support{\b0}
+Dialogue: 1,0:02:52.13,0:02:53.26,Default-2,,0,0,0,,{\b1}than anyone else, right?{\b0}
+Dialogue: 1,0:02:53.34,0:02:54.55,Default-2,,0,0,0,,{\b1}You need my help.{\b0}
+Dialogue: 1,0:02:54.63,0:02:56.64,Default-2,,0,0,0,,{\b1}I don't know\Nwhat you're talking about.{\b0}
+Dialogue: 1,0:02:56.72,0:02:57.89,Default-2,,0,0,0,,{\b1}You're confused.{\b0}
+Dialogue: 1,0:02:58.18,0:03:00.35,Default-2,,0,0,0,,{\b1}I'm helping out\Nwith both magic and items.{\b0}
+Dialogue: 1,0:03:00.43,0:03:02.35,Default-2,,0,0,0,,{\b1}How do you plan\Nto get by once you leave us?{\b0}
+Dialogue: 1,0:03:02.43,0:03:04.77,Default-2,,0,0,0,,{\b1}You think another party\Nwants to recruit you?{\b0}
+Dialogue: 1,0:03:04.85,0:03:06.48,Default-2,,0,0,0,,{\b1}Yeah, sure, you're a B-rank.{\b0}
+Dialogue: 1,0:03:06.56,0:03:07.56,Default-2,,0,0,0,,{\b1}But that's only because{\b0}
+Dialogue: 1,0:03:07.65,0:03:09.65,Default-2,,0,0,0,,{\b1}a childhood buddy\Ndid you a favor.{\b0}
+Dialogue: 1,0:03:09.73,0:03:11.61,Default-2,,0,0,0,,{\b1}You should be grateful\Nyou get to tag along{\b0}
+Dialogue: 1,0:03:11.69,0:03:14.19,Default-2,,0,0,0,,{\b1}with a prestigious party\Nlike Thunder Pike.{\b0}
+Dialogue: 1,0:03:14.28,0:03:16.45,Default-2,,0,0,0,,{\b1}Hmm. Then you think\Nyou'll be just fine{\b0}
+Dialogue: 1,0:03:16.53,0:03:17.78,Default-2,,0,0,0,,{\b1}without my support.{\b0}
+Dialogue: 1,0:03:18.07,0:03:20.08,Default-2,,0,0,0,,{\b1}Oh, good.\NNow, you understand.{\b0}
+Dialogue: 1,0:03:20.37,0:03:23.00,Default-2,,0,0,0,,{\b1}If you leave,\Nwe won't notice any difference.{\b0}
+Dialogue: 1,0:03:23.08,0:03:25.29,Default-2,,0,0,0,,{\b1}In that case,\NI'm definitely out of here.{\b0}
+Dialogue: 1,0:03:25.37,0:03:27.50,Default-2,,0,0,0,,{\b1}Thanks a lot\Nfor the last five years.{\b0}
+Dialogue: 1,0:03:27.58,0:03:29.84,Default-2,,0,0,0,,{\b1}Wait, no.\NI don't owe you anything.{\b0}
+Dialogue: 1,0:03:30.34,0:03:32.13,Default-2,,0,0,0,,{\b1}You should thank me\Nfor everything I've done.{\b0}
+Dialogue: 1,0:03:32.21,0:03:33.67,Default-2,,0,0,0,,{\b1}Feel free to come\Ncrawling back,{\b0}
+Dialogue: 1,0:03:33.76,0:03:35.72,Default-2,,0,0,0,,{\b1}but don't expect\Nthere to be a spot for ya.{\b0}
+Dialogue: 1,0:03:35.80,0:03:36.72,Default-2,,0,0,0,,{\b1}Moron.{\b0}
+Dialogue: 1,0:03:36.80,0:03:38.30,Default-2,,0,0,0,,{\b1}I wish you good fortune.{\b0}
+Dialogue: 1,0:03:38.39,0:03:39.55,Default-2,,0,0,0,,{\b1}Have a nice life.{\b0}
+Dialogue: 1,0:03:39.64,0:03:41.31,Default-2,,0,0,0,,{\b1}You're sure you want to go?{\b0}
+Dialogue: 1,0:03:41.39,0:03:43.14,Default-2,,0,0,0,,{\b1}If you say\Nthis was a bad joke now,{\b0}
+Dialogue: 1,0:03:43.22,0:03:44.89,Default-2,,0,0,0,,{\b1}maybe we can reconsider.{\b0}
+Dialogue: 1,0:03:46.48,0:03:48.06,Default-2,,0,0,0,,{\b1}[gulps]{\b0}
+Dialogue: 1,0:03:48.15,0:03:50.11,Default-2,,0,0,0,,{\b1}[thuds]\NI won't put up with this!{\b0}
+Dialogue: 1,0:03:58.20,0:04:01.45,Default-2,,0,0,0,,{\b1}I LEFT MY A-RANK PARTY\NTO HELP MY FORMER{\b0}
+Dialogue: 1,0:04:01.53,0:04:05.08,Default-2,,0,0,0,,{\b1}STUDENTS REACH THE\NDUNGEON DEPTHS{\b0}
+Dialogue: 1,0:05:19.99,0:05:23.99,Default-2,,0,0,0,,{\b1}THE ADVENTURE CITY FINIS{\b0}
+Dialogue: 1,0:05:24.99,0:05:30.87,Default-2,,0,0,0,,{\b1}EPISODE 1\NCLOVER IS BORN{\b0}
+Dialogue: 1,0:05:32.88,0:05:34.67,Default-2,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:05:34.75,0:05:37.63,Default-2,,0,0,0,,{\b1}I've gotta get some new gear\Nif I'm ever gonna rank up.{\b0}
+Dialogue: 1,0:05:37.71,0:05:41.13,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:05:41.22,0:05:42.38,Default-2,,0,0,0,,{\b1}Good morning.{\b0}
+Dialogue: 1,0:05:42.47,0:05:43.68,Default-2,,0,0,0,,{\b1}What can I help you with?{\b0}
+Dialogue: 1,0:05:43.76,0:05:44.89,Default-2,,0,0,0,,{\b1}Yeah, uh...{\b0}
+Dialogue: 1,0:05:44.97,0:05:47.18,Default-2,,0,0,0,,{\b1}I'm actually here\Nlooking for some new work?{\b0}
+Dialogue: 1,0:05:47.26,0:05:48.81,Default-2,,0,0,0,,{\b1}I wasn't expecting that.{\b0}
+Dialogue: 1,0:05:48.89,0:05:49.98,Default-2,,0,0,0,,{\b1}Did something odd happen{\b0}
+Dialogue: 1,0:05:50.06,0:05:51.44,Default-2,,0,0,0,,{\b1}between you and Thunder Pike?{\b0}
+Dialogue: 1,0:05:51.52,0:05:54.15,Default-2,,0,0,0,,{\b1}[YUKE] I decided to leave\Nthe party yesterday.{\b0}
+Dialogue: 1,0:05:54.23,0:05:55.65,Default-2,,0,0,0,,{\b1}Oh, dear.\NWell, I suppose{\b0}
+Dialogue: 1,0:05:55.73,0:05:58.28,Default-2,,0,0,0,,{\b1}a lot can happen\Nover the course of five years.{\b0}
+Dialogue: 1,0:05:58.36,0:05:59.99,Default-2,,0,0,0,,{\b1}Let's set you up for success.{\b0}
+Dialogue: 1,0:06:00.07,0:06:01.32,Default-2,,0,0,0,,{\b1}Fill this out, please.{\b0}
+Dialogue: 1,0:06:03.36,0:06:04.66,Default-2,,0,0,0,,{\b1}[YUKE]\NName: Yuke Feldio.{\b0}
+Dialogue: 1,0:06:04.74,0:06:06.70,Default-2,,0,0,0,,{\b1}Age: 20.\NSex: Male.{\b0}
+Dialogue: 1,0:06:06.78,0:06:08.20,Default-2,,0,0,0,,{\b1}Job: Red Mage and Alchemist.{\b0}
+Dialogue: 1,0:06:08.29,0:06:10.54,Default-2,,0,0,0,,{\b1}[MAMAR]\NMy, what gorgeous handwriting.{\b0}
+Dialogue: 1,0:06:10.62,0:06:12.46,Default-2,,0,0,0,,{\b1}[YUKE] [chuckles]\NPart of the job.{\b0}
+Dialogue: 1,0:06:12.54,0:06:14.63,Default-2,,0,0,0,,{\b1}Alchemy requires\Nprecise penmanship.{\b0}
+Dialogue: 1,0:06:14.71,0:06:15.96,Default-2,,0,0,0,,{\b1}It's so neat.{\b0}
+Dialogue: 1,0:06:16.29,0:06:17.67,Default-2,,0,0,0,,{\b1}I'll get this posted\Nright away,{\b0}
+Dialogue: 1,0:06:17.75,0:06:19.55,Default-2,,0,0,0,,{\b1}-and then we can look --\N-[MARINA] Mr. Feldio!{\b0}
+Dialogue: 1,0:06:20.17,0:06:22.59,Default-2,,0,0,0,,{\b1}It's been ages\Nsince I've seen you!{\b0}
+Dialogue: 1,0:06:22.67,0:06:24.55,Default-2,,0,0,0,,{\b1}You're Marina, is that right?{\b0}
+Dialogue: 1,0:06:24.93,0:06:26.51,Default-2,,0,0,0,,{\b1}Yes, Sir!\NThat's me!{\b0}
+Dialogue: 1,0:06:26.80,0:06:27.85,Default-2,,0,0,0,,{\b1}I wanted to thank you{\b0}
+Dialogue: 1,0:06:27.93,0:06:30.22,Default-2,,0,0,0,,{\b1}for the Adventurer\NPreliminary Training!{\b0}
+Dialogue: 1,0:06:30.31,0:06:31.56,Default-2,,0,0,0,,{\b1}It's been half a year.{\b0}
+Dialogue: 1,0:06:31.64,0:06:33.31,Default-2,,0,0,0,,{\b1}Have you fared well\Nsince I taught you?{\b0}
+Dialogue: 1,0:06:33.39,0:06:34.35,Default-2,,0,0,0,,{\b1}[MARINA]\NUh-huh!{\b0}
+Dialogue: 1,0:06:34.44,0:06:36.06,Default-2,,0,0,0,,{\b1}Silk and Rain\Nare doing great, too!{\b0}
+Dialogue: 1,0:06:36.15,0:06:37.69,Default-2,,0,0,0,,{\b1}I'm glad to hear that.{\b0}
+Dialogue: 1,0:06:37.77,0:06:39.40,Default-2,,0,0,0,,{\b1}What brings you\Nby the guild today?{\b0}
+Dialogue: 1,0:06:39.48,0:06:40.98,Default-2,,0,0,0,,{\b1}Trying to find a new party.{\b0}
+Dialogue: 1,0:06:41.07,0:06:42.74,Default-2,,0,0,0,,{\b1}What?\NYou're on the market?{\b0}
+Dialogue: 1,0:06:42.82,0:06:43.90,Default-2,,0,0,0,,{\b1}-Hold on.\N-[gasps]{\b0}
+Dialogue: 1,0:06:43.99,0:06:44.99,Default-2,,0,0,0,,{\b1}That's great!{\b0}
+Dialogue: 1,0:06:45.07,0:06:47.37,Default-2,,0,0,0,,{\b1}We'd love our old teacher\Nto join up with us!{\b0}
+Dialogue: 1,0:06:49.83,0:06:50.95,Default-2,,0,0,0,,{\b1}One more time.{\b0}
+Dialogue: 1,0:06:51.04,0:06:52.45,Default-2,,0,0,0,,{\b1}You want to start\Ngoing on quests{\b0}
+Dialogue: 1,0:06:52.54,0:06:54.00,Default-2,,0,0,0,,{\b1}with your former students?{\b0}
+Dialogue: 1,0:06:54.08,0:06:56.25,Default-2,,0,0,0,,{\b1}Meaning you would\Nbecome our fourth member.{\b0}
+Dialogue: 1,0:06:56.33,0:06:58.21,Default-2,,0,0,0,,{\b1}That's the gist.\NSound good?{\b0}
+Dialogue: 1,0:06:58.29,0:07:00.30,Default-2,,0,0,0,,{\b1}We want him\Nto join the team, don't we?{\b0}
+Dialogue: 1,0:07:00.38,0:07:01.96,Default-2,,0,0,0,,{\b1}Rain? Silk? Speak up.{\b0}
+Dialogue: 1,0:07:02.46,0:07:03.84,Default-2,,0,0,0,,{\b1}Hmm.\NOf course.{\b0}
+Dialogue: 1,0:07:03.92,0:07:05.26,Default-2,,0,0,0,,{\b1}I don't see an issue.{\b0}
+Dialogue: 1,0:07:05.34,0:07:07.68,Default-2,,0,0,0,,{\b1}Don't get me wrong,\NI'm not opposed to it.{\b0}
+Dialogue: 1,0:07:08.10,0:07:10.31,Default-2,,0,0,0,,{\b1}You're sure you want this,\NMr. Feldio?{\b0}
+Dialogue: 1,0:07:10.39,0:07:13.43,Default-2,,0,0,0,,{\b1}We're a tiny D-rank party\Nthat's barely starting out.{\b0}
+Dialogue: 1,0:07:14.02,0:07:15.60,Default-2,,0,0,0,,{\b1}As a B-rank adventurer,{\b0}
+Dialogue: 1,0:07:15.69,0:07:16.81,Default-2,,0,0,0,,{\b1}you wouldn't be gaining much{\b0}
+Dialogue: 1,0:07:16.90,0:07:18.90,Default-2,,0,0,0,,{\b1}from joining a group\Nso far beneath you.{\b0}
+Dialogue: 1,0:07:18.98,0:07:21.02,Default-2,,0,0,0,,{\b1}That's definitely\Nnot going to be an issue.{\b0}
+Dialogue: 1,0:07:21.11,0:07:22.78,Default-2,,0,0,0,,{\b1}To be honest,\NI think I'm probably better{\b0}
+Dialogue: 1,0:07:22.86,0:07:24.19,Default-2,,0,0,0,,{\b1}suited for this kinda role.{\b0}
+Dialogue: 1,0:07:24.28,0:07:26.11,Default-2,,0,0,0,,{\b1}I'm sorry,\Nwhat does that mean?{\b0}
+Dialogue: 1,0:07:26.20,0:07:28.32,Default-2,,0,0,0,,{\b1}A-rank parties are always\Ntaking on dangerous{\b0}
+Dialogue: 1,0:07:28.41,0:07:30.41,Default-2,,0,0,0,,{\b1}high-level quests\Nin dank dungeons.{\b0}
+Dialogue: 1,0:07:30.49,0:07:32.20,Default-2,,0,0,0,,{\b1}I was constantly having\Nto use items,{\b0}
+Dialogue: 1,0:07:32.29,0:07:33.75,Default-2,,0,0,0,,{\b1}which put me in deep debt.{\b0}
+Dialogue: 1,0:07:33.83,0:07:35.29,Default-2,,0,0,0,,{\b1}So, in a much weaker party...{\b0}
+Dialogue: 1,0:07:35.37,0:07:36.83,Default-2,,0,0,0,,{\b1}Uh, I'm sorry.{\b0}
+Dialogue: 1,0:07:37.33,0:07:38.83,Default-2,,0,0,0,,{\b1}[SILK] Please.\NNo offense taken.{\b0}
+Dialogue: 1,0:07:38.92,0:07:40.50,Default-2,,0,0,0,,{\b1}D-rank quests are perfect.{\b0}
+Dialogue: 1,0:07:40.59,0:07:42.34,Default-2,,0,0,0,,{\b1}They make far more\Neconomic sense{\b0}
+Dialogue: 1,0:07:42.42,0:07:43.76,Default-2,,0,0,0,,{\b1}for someone like me.{\b0}
+Dialogue: 1,0:07:43.84,0:07:45.13,Default-2,,0,0,0,,{\b1}Interesting.{\b0}
+Dialogue: 1,0:07:45.22,0:07:46.84,Default-2,,0,0,0,,{\b1}All right, then we agree.{\b0}
+Dialogue: 1,0:07:46.93,0:07:48.51,Default-2,,0,0,0,,{\b1}-He's one of us!\N-Yes.{\b0}
+Dialogue: 1,0:07:48.59,0:07:49.55,Default-2,,0,0,0,,{\b1}One of us.{\b0}
+Dialogue: 1,0:07:49.64,0:07:51.60,Default-2,,0,0,0,,{\b1}Mr. Feldio.\NWelcome!{\b0}
+Dialogue: 1,0:07:51.68,0:07:53.64,Default-2,,0,0,0,,{\b1}Okay, first,\Ndon't be so formal.{\b0}
+Dialogue: 1,0:07:53.72,0:07:55.35,Default-2,,0,0,0,,{\b1}If we're going to be\Nadventuring together,{\b0}
+Dialogue: 1,0:07:55.43,0:07:56.77,Default-2,,0,0,0,,{\b1}then you should call me Yuke.{\b0}
+Dialogue: 1,0:07:56.85,0:07:59.48,Default-2,,0,0,0,,{\b1}Sure!\NThis'll be so much fun, Yuke!{\b0}
+Dialogue: 1,0:07:59.56,0:08:02.94,Default-2,,0,0,0,,{\b1}It's a pleasure to have\Nyou on board, Mister, uh, Yuke.{\b0}
+Dialogue: 1,0:08:03.03,0:08:05.82,Default-2,,0,0,0,,{\b1}We have much to learn\Nfrom you, Yuke, Sir.{\b0}
+Dialogue: 1,0:08:06.24,0:08:07.78,Default-2,,0,0,0,,{\b1}Thanks.\NI'm thrilled.{\b0}
+Dialogue: 1,0:08:08.45,0:08:10.74,Default-2,,0,0,0,,{\b1}[YUKE] I haven't felt like\Nthis in forever.{\b0}
+Dialogue: 1,0:08:11.74,0:08:14.16,Default-2,,0,0,0,,{\b1}What should we do\Non our first day as a team?{\b0}
+Dialogue: 1,0:08:14.24,0:08:15.50,Default-2,,0,0,0,,{\b1}Do you have any quests?{\b0}
+Dialogue: 1,0:08:15.75,0:08:18.08,Default-2,,0,0,0,,{\b1}We took a job\Ncollecting magic iron ore.{\b0}
+Dialogue: 1,0:08:18.42,0:08:20.58,Default-2,,0,0,0,,{\b1}Out in the Paintal Abandoned\NMine Dungeon.{\b0}
+Dialogue: 1,0:08:20.67,0:08:22.88,Default-2,,0,0,0,,{\b1}-[eagle screeching]\N-[indistinct chatter]{\b0}
+Dialogue: 1,0:08:23.50,0:08:25.42,Default-2,,0,0,0,,{\b1}[eagle screeching]{\b0}
+Dialogue: 1,0:08:25.51,0:08:26.84,Default-2,,0,0,0,,{\b1}[YUKE]\NIt's been a while.{\b0}
+Dialogue: 1,0:08:28.01,0:08:29.05,Default-2,,0,0,0,,{\b1}Let's see.{\b0}
+Dialogue: 1,0:08:29.13,0:08:30.14,Default-2,,0,0,0,,{\b1}If I remember correctly,{\b0}
+Dialogue: 1,0:08:30.22,0:08:31.51,Default-2,,0,0,0,,{\b1}there are several\Ngood spots to mine{\b0}
+Dialogue: 1,0:08:31.60,0:08:33.22,Default-2,,0,0,0,,{\b1}what we need\Non the dungeon's sixth floor.{\b0}
+Dialogue: 1,0:08:33.31,0:08:35.72,Default-2,,0,0,0,,{\b1}Yes, but we don't want\Nto have to go up against{\b0}
+Dialogue: 1,0:08:35.81,0:08:37.27,Default-2,,0,0,0,,{\b1}the boss on the fifth floor.{\b0}
+Dialogue: 1,0:08:37.35,0:08:38.52,Default-2,,0,0,0,,{\b1}We'd be much more comfortable{\b0}
+Dialogue: 1,0:08:38.60,0:08:39.85,Default-2,,0,0,0,,{\b1}if we could gather\Nthe magic ore{\b0}
+Dialogue: 1,0:08:39.94,0:08:41.23,Default-2,,0,0,0,,{\b1}in another location.{\b0}
+Dialogue: 1,0:08:41.69,0:08:44.27,Default-2,,0,0,0,,{\b1}I've got you. We'll explore\Nthe fourth floor, then.{\b0}
+Dialogue: 1,0:08:44.53,0:08:46.49,Default-2,,0,0,0,,{\b1}Let's stay alert,\Nbut have some fun, as well.{\b0}
+Dialogue: 1,0:08:46.57,0:08:47.74,Default-2,,0,0,0,,{\b1}[fingers snap]{\b0}
+Dialogue: 1,0:08:49.28,0:08:51.11,Default-2,,0,0,0,,{\b1}-[clinking]\N-[sighs]{\b0}
+Dialogue: 1,0:08:52.78,0:08:54.91,Default-2,,0,0,0,,{\b1}[YUKE] They're doing everything\Nthe way I taught them.{\b0}
+Dialogue: 1,0:08:55.66,0:08:57.04,Default-2,,0,0,0,,{\b1}That said...{\b0}
+Dialogue: 1,0:08:57.12,0:08:58.46,Default-2,,0,0,0,,{\b1}-Hey Marina.\N-Hm?{\b0}
+Dialogue: 1,0:08:58.54,0:09:00.42,Default-2,,0,0,0,,{\b1}-Why don't I take the lead?\N-Huh?{\b0}
+Dialogue: 1,0:09:00.50,0:09:02.50,Default-2,,0,0,0,,{\b1}I thought you said\Nyou were a Red Mage.{\b0}
+Dialogue: 1,0:09:02.58,0:09:03.67,Default-2,,0,0,0,,{\b1}If a party doesn't have{\b0}
+Dialogue: 1,0:09:03.75,0:09:05.55,Default-2,,0,0,0,,{\b1}a Thief or a Scout\Non its roster,{\b0}
+Dialogue: 1,0:09:05.63,0:09:07.30,Default-2,,0,0,0,,{\b1}the toughest Sword Mage\Nis the person{\b0}
+Dialogue: 1,0:09:07.38,0:09:09.17,Default-2,,0,0,0,,{\b1}who's supposed to act\Nas vanguard.{\b0}
+Dialogue: 1,0:09:09.42,0:09:10.93,Default-2,,0,0,0,,{\b1}[YUKE]\NUsually, yes.{\b0}
+Dialogue: 1,0:09:11.01,0:09:11.68,Default-2,,0,0,0,,{\b1}DETECTING LANTERN{\b0}
+Dialogue: 1,0:09:11.76,0:09:14.01,Default-2,,0,0,0,,{\b1}But while I may broke,\NI'm resourceful.{\b0}
+Dialogue: 1,0:09:14.10,0:09:15.10,Default-2,,0,0,0,,{\b1}Observe.{\b0}
+Dialogue: 1,0:09:15.18,0:09:16.27,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:09:16.35,0:09:18.23,Default-2,,0,0,0,,{\b1}So pretty.\NWhat is it?{\b0}
+Dialogue: 1,0:09:18.31,0:09:21.44,Default-2,,0,0,0,,{\b1}This is a handy artifact\Nknown as a Detecting Lantern.{\b0}
+Dialogue: 1,0:09:21.52,0:09:23.36,Default-2,,0,0,0,,{\b1}It burns a special type of oil.{\b0}
+Dialogue: 1,0:09:23.73,0:09:24.90,Default-2,,0,0,0,,{\b1}With this in hand,{\b0}
+Dialogue: 1,0:09:24.98,0:09:28.28,Default-2,,0,0,0,,{\b1}we can detect traps as easily\Nas an experienced Thief would.{\b0}
+Dialogue: 1,0:09:28.36,0:09:30.90,Default-2,,0,0,0,,{\b1}-I can see all of them!\N-Amazing.{\b0}
+Dialogue: 1,0:09:30.99,0:09:34.20,Default-2,,0,0,0,,{\b1}The special oil must surely\Nbe expensive to buy, though.{\b0}
+Dialogue: 1,0:09:34.28,0:09:35.62,Default-2,,0,0,0,,{\b1}Don't be concerned.{\b0}
+Dialogue: 1,0:09:36.03,0:09:37.54,Default-2,,0,0,0,,{\b1}I can make more\Nof the oil myself{\b0}
+Dialogue: 1,0:09:37.62,0:09:38.95,Default-2,,0,0,0,,{\b1}by using alchemy.{\b0}
+Dialogue: 1,0:09:39.41,0:09:41.25,Default-2,,0,0,0,,{\b1}How about you\Nthree follow behind me.{\b0}
+Dialogue: 1,0:09:41.33,0:09:42.75,Default-2,,0,0,0,,{\b1}Marina, take the rear.{\b0}
+Dialogue: 1,0:09:42.83,0:09:44.63,Default-2,,0,0,0,,{\b1}-Watch for ambushes.\N-Of course!{\b0}
+Dialogue: 1,0:09:44.71,0:09:47.46,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:09:47.55,0:09:49.05,Default-2,,0,0,0,,{\b1}Be careful.\NThere's a trap.{\b0}
+Dialogue: 1,0:09:49.13,0:09:50.38,Default-2,,0,0,0,,{\b1}Right.\NThanks.{\b0}
+Dialogue: 1,0:09:50.47,0:09:51.93,Default-2,,0,0,0,,{\b1}Marina.\NYou see it?{\b0}
+Dialogue: 1,0:09:52.01,0:09:54.47,Default-2,,0,0,0,,{\b1}Yeah, but I want\Na closer look! [chuckles]{\b0}
+Dialogue: 1,0:09:56.85,0:09:57.97,Default-2,,0,0,0,,{\b1}[YUKE]\NThis was the first dungeon{\b0}
+Dialogue: 1,0:09:58.06,0:09:59.77,Default-2,,0,0,0,,{\b1}Thunder Pike explored.{\b0}
+Dialogue: 1,0:09:59.85,0:10:01.31,Default-2,,0,0,0,,{\b1}That takes me back.{\b0}
+Dialogue: 1,0:10:01.39,0:10:03.52,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:10:04.10,0:10:05.36,Default-2,,0,0,0,,{\b1}[gasps]\NWait.{\b0}
+Dialogue: 1,0:10:05.44,0:10:06.52,Default-2,,0,0,0,,{\b1}Stop!{\b0}
+Dialogue: 1,0:10:06.61,0:10:08.94,Default-2,,0,0,0,,{\b1}Something's moving\Nin the chamber ahead of us.{\b0}
+Dialogue: 1,0:10:09.61,0:10:11.24,Default-2,,0,0,0,,{\b1}Prepare to fight.{\b0}
+Dialogue: 1,0:10:11.32,0:10:15.12,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:10:15.20,0:10:17.16,Default-2,,0,0,0,,{\b1}[all panting]{\b0}
+Dialogue: 1,0:10:18.08,0:10:20.04,Default-2,,0,0,0,,{\b1}-[growling]\N-[YUKE] Bogles!{\b0}
+Dialogue: 1,0:10:21.29,0:10:22.79,Default-2,,0,0,0,,{\b1}Better act fast!{\b0}
+Dialogue: 1,0:10:23.67,0:10:25.38,Default-2,,0,0,0,,{\b1}[growls, roars]{\b0}
+Dialogue: 1,0:10:25.46,0:10:27.42,Default-2,,0,0,0,,{\b1}I can handle the other ones!{\b0}
+Dialogue: 1,0:10:27.50,0:10:28.80,Default-2,,0,0,0,,{\b1}Physical Enchant!{\b0}
+Dialogue: 1,0:10:28.88,0:10:30.96,Default-2,,0,0,0,,{\b1}[roars]{\b0}
+Dialogue: 1,0:10:32.72,0:10:33.93,Default-2,,0,0,0,,{\b1}Snare!{\b0}
+Dialogue: 1,0:10:34.01,0:10:34.89,Default-2,,0,0,0,,{\b1}[roaring]{\b0}
+Dialogue: 1,0:10:34.97,0:10:36.22,Default-2,,0,0,0,,{\b1}SNARE{\b0}
+Dialogue: 1,0:10:37.76,0:10:39.10,Default-2,,0,0,0,,{\b1}Now, Marina!{\b0}
+Dialogue: 1,0:10:39.35,0:10:40.93,Default-2,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:10:41.02,0:10:42.89,Default-2,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:10:44.19,0:10:45.65,Default-2,,0,0,0,,{\b1}Excellent work.{\b0}
+Dialogue: 1,0:10:45.90,0:10:49.73,Default-2,,0,0,0,,{\b1}Did you just use\Nyour support magic on me?{\b0}
+Dialogue: 1,0:10:50.11,0:10:51.19,Default-2,,0,0,0,,{\b1}Yup.{\b0}
+Dialogue: 1,0:10:51.28,0:10:53.45,Default-2,,0,0,0,,{\b1}I buffed you with three\Ntypes of Physical Enchant.{\b0}
+Dialogue: 1,0:10:53.53,0:10:56.07,Default-2,,0,0,0,,{\b1}What? That was three\Nkinds at the same time?{\b0}
+Dialogue: 1,0:10:56.16,0:10:57.70,Default-2,,0,0,0,,{\b1}And you must've been\Nusing quick casts,{\b0}
+Dialogue: 1,0:10:57.78,0:10:59.70,Default-2,,0,0,0,,{\b1}because I didn't hear\Nany incantations!{\b0}
+Dialogue: 1,0:10:59.79,0:11:01.62,Default-2,,0,0,0,,{\b1}You made me feel like\NI was weightless,{\b0}
+Dialogue: 1,0:11:01.70,0:11:03.41,Default-2,,0,0,0,,{\b1}so that fight was super easy.{\b0}
+Dialogue: 1,0:11:03.50,0:11:05.12,Default-2,,0,0,0,,{\b1}I can't take much credit.{\b0}
+Dialogue: 1,0:11:05.21,0:11:06.50,Default-2,,0,0,0,,{\b1}You've grown strong.{\b0}
+Dialogue: 1,0:11:06.58,0:11:09.13,Default-2,,0,0,0,,{\b1}Now. Let's collect some ore\Nand get a move on.{\b0}
+Dialogue: 1,0:11:09.55,0:11:11.30,Default-2,,0,0,0,,{\b1}[ALL]\NAh...{\b0}
+Dialogue: 1,0:11:12.59,0:11:14.05,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:11:14.68,0:11:16.93,Default-2,,0,0,0,,{\b1}By the way, what's your\Ndungeon strategy like?{\b0}
+Dialogue: 1,0:11:17.01,0:11:19.22,Default-2,,0,0,0,,{\b1}-Do you rest after each floor?\N-Yeah.{\b0}
+Dialogue: 1,0:11:19.30,0:11:21.64,Default-2,,0,0,0,,{\b1}We take stock\Nof our party status then, too.{\b0}
+Dialogue: 1,0:11:21.72,0:11:23.60,Default-2,,0,0,0,,{\b1}Another thing\Nwe learned from you!{\b0}
+Dialogue: 1,0:11:23.68,0:11:25.85,Default-2,,0,0,0,,{\b1}We're faithful\Nto the fundamentals.{\b0}
+Dialogue: 1,0:11:26.31,0:11:27.73,Default-2,,0,0,0,,{\b1}Music to my ears.{\b0}
+Dialogue: 1,0:11:27.81,0:11:28.90,Default-2,,0,0,0,,{\b1}Why don't we stop here?{\b0}
+Dialogue: 1,0:11:28.98,0:11:30.44,Default-2,,0,0,0,,{\b1}Then, we'll venture further.{\b0}
+Dialogue: 1,0:11:30.94,0:11:32.28,Default-2,,0,0,0,,{\b1}Hm?{\b0}
+Dialogue: 1,0:11:32.57,0:11:35.07,Default-2,,0,0,0,,{\b1}No damage\Nto my weapons or armor.{\b0}
+Dialogue: 1,0:11:35.15,0:11:36.70,Default-2,,0,0,0,,{\b1}Plus, plenty of strength.{\b0}
+Dialogue: 1,0:11:36.78,0:11:39.03,Default-2,,0,0,0,,{\b1}I retrieved every arrow\NI shot.{\b0}
+Dialogue: 1,0:11:39.12,0:11:40.49,Default-2,,0,0,0,,{\b1}No losses here.{\b0}
+Dialogue: 1,0:11:40.58,0:11:42.66,Default-2,,0,0,0,,{\b1}I haven't cast any spells yet.{\b0}
+Dialogue: 1,0:11:42.74,0:11:44.96,Default-2,,0,0,0,,{\b1}Hardly anything lost\Nfor me, either.{\b0}
+Dialogue: 1,0:11:45.04,0:11:46.37,Default-2,,0,0,0,,{\b1}With mana to spare.{\b0}
+Dialogue: 1,0:11:46.46,0:11:49.96,Default-2,,0,0,0,,{\b1}SECOND FLOOR{\b0}
+Dialogue: 1,0:11:55.63,0:11:57.43,Default-2,,0,0,0,,{\b1}[growls, roars]{\b0}
+Dialogue: 1,0:11:57.51,0:11:58.68,Default-2,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:11:58.76,0:12:00.14,Default-2,,0,0,0,,{\b1}-[Yuke grunts]\N-[growls]{\b0}
+Dialogue: 1,0:12:00.22,0:12:01.76,Default-2,,0,0,0,,{\b1}[YUKE]\NA horde of dead minors!{\b0}
+Dialogue: 1,0:12:01.85,0:12:03.52,Default-2,,0,0,0,,{\b1}DEAD MINERS{\b0}
+Dialogue: 1,0:12:03.77,0:12:04.89,Default-2,,0,0,0,,{\b1}Go, Rain!{\b0}
+Dialogue: 1,0:12:04.98,0:12:06.89,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:12:06.98,0:12:09.52,Default-2,,0,0,0,,{\b1}God in heaven,\Nhear my plea and bless us.{\b0}
+Dialogue: 1,0:12:09.61,0:12:11.52,Default-2,,0,0,0,,{\b1}I'll cover her,\Nbut I'll need help!{\b0}
+Dialogue: 1,0:12:11.61,0:12:12.65,Default-2,,0,0,0,,{\b1}I gotcha!{\b0}
+Dialogue: 1,0:12:12.73,0:12:14.03,Default-2,,0,0,0,,{\b1}Leave this to me.{\b0}
+Dialogue: 1,0:12:14.11,0:12:15.15,Default-2,,0,0,0,,{\b1}Protection!{\b0}
+Dialogue: 1,0:12:15.24,0:12:16.57,Default-2,,0,0,0,,{\b1}Little Blessing!{\b0}
+Dialogue: 1,0:12:16.65,0:12:19.70,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:12:19.78,0:12:21.58,Default-2,,0,0,0,,{\b1}[undead groaning]{\b0}
+Dialogue: 1,0:12:21.66,0:12:23.41,Default-2,,0,0,0,,{\b1}The undead stopped advancing!{\b0}
+Dialogue: 1,0:12:24.12,0:12:25.33,Default-2,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:12:25.41,0:12:28.12,Default-2,,0,0,0,,{\b1}Help them to find peace\Nin the heavens above{\b0}
+Dialogue: 1,0:12:28.50,0:12:29.79,Default-2,,0,0,0,,{\b1}and Turn Undead!{\b0}
+Dialogue: 1,0:12:30.21,0:12:31.29,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:12:31.38,0:12:33.38,Default-2,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:12:34.34,0:12:35.63,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:12:36.09,0:12:38.84,Default-2,,0,0,0,,{\b1}-Wow, Rain! That's impressive!\N-Thank you.{\b0}
+Dialogue: 1,0:12:38.93,0:12:40.84,Default-2,,0,0,0,,{\b1}But you're the ones\Nwho bought me time.{\b0}
+Dialogue: 1,0:12:40.93,0:12:42.35,Default-2,,0,0,0,,{\b1}You saved our lives!{\b0}
+Dialogue: 1,0:12:42.43,0:12:43.56,Default-2,,0,0,0,,{\b1}I don't know of many people{\b0}
+Dialogue: 1,0:12:43.64,0:12:45.10,Default-2,,0,0,0,,{\b1}who are able to use Turn Undead{\b0}
+Dialogue: 1,0:12:45.18,0:12:46.77,Default-2,,0,0,0,,{\b1}on the scale you just did.{\b0}
+Dialogue: 1,0:12:46.85,0:12:49.06,Default-2,,0,0,0,,{\b1}It probably consumed\Na lot of your reserves.{\b0}
+Dialogue: 1,0:12:49.65,0:12:51.02,Default-2,,0,0,0,,{\b1}Refresh Mana.{\b0}
+Dialogue: 1,0:12:51.27,0:12:52.69,Default-2,,0,0,0,,{\b1}[RAIN]\NRefresh mana?{\b0}
+Dialogue: 1,0:12:53.11,0:12:54.48,Default-2,,0,0,0,,{\b1}I can't believe\Nyou're able to use{\b0}
+Dialogue: 1,0:12:54.57,0:12:55.61,Default-2,,0,0,0,,{\b1}something like that!{\b0}
+Dialogue: 1,0:12:55.69,0:12:57.82,Default-2,,0,0,0,,{\b1}Ooh, is it,\Nlike a really hard spell?{\b0}
+Dialogue: 1,0:12:57.90,0:12:59.28,Default-2,,0,0,0,,{\b1}Yes.\NExtremely.{\b0}
+Dialogue: 1,0:12:59.36,0:13:01.11,Default-2,,0,0,0,,{\b1}It's a rare technique\Nthat can only be{\b0}
+Dialogue: 1,0:13:01.20,0:13:02.82,Default-2,,0,0,0,,{\b1}mastered by Red Mages.{\b0}
+Dialogue: 1,0:13:02.91,0:13:04.41,Default-2,,0,0,0,,{\b1}That spell alone\Ncan get you into{\b0}
+Dialogue: 1,0:13:04.49,0:13:05.99,Default-2,,0,0,0,,{\b1}an A-rank party.{\b0}
+Dialogue: 1,0:13:06.08,0:13:08.54,Default-2,,0,0,0,,{\b1}-Ah!\N-You're so talented!{\b0}
+Dialogue: 1,0:13:08.79,0:13:10.67,Default-2,,0,0,0,,{\b1}Rain is exaggerating a bit.{\b0}
+Dialogue: 1,0:13:10.92,0:13:12.54,Default-2,,0,0,0,,{\b1}Being a Red Mage\Nis a niche job,{\b0}
+Dialogue: 1,0:13:12.63,0:13:15.09,Default-2,,0,0,0,,{\b1}so I learned a few tricks\Nto expand my abilities.{\b0}
+Dialogue: 1,0:13:15.50,0:13:17.55,Default-2,,0,0,0,,{\b1}Let me tell you, that\Ngrimoire was a tough one{\b0}
+Dialogue: 1,0:13:17.63,0:13:19.05,Default-2,,0,0,0,,{\b1}to get my hands on.{\b0}
+Dialogue: 1,0:13:19.13,0:13:20.43,Default-2,,0,0,0,,{\b1}Hm.{\b0}
+Dialogue: 1,0:13:22.47,0:13:24.85,Default-2,,0,0,0,,{\b1}Why are you soaking\Nthe ground under us?{\b0}
+Dialogue: 1,0:13:24.93,0:13:27.72,Default-2,,0,0,0,,{\b1}I'm pouring holy water\Nover the undead's footprints.{\b0}
+Dialogue: 1,0:13:27.81,0:13:29.06,Default-2,,0,0,0,,{\b1}It's an easy way to keep them{\b0}
+Dialogue: 1,0:13:29.14,0:13:30.85,Default-2,,0,0,0,,{\b1}from following\Nor ambushing us.{\b0}
+Dialogue: 1,0:13:30.94,0:13:33.27,Default-2,,0,0,0,,{\b1}Isn't that an expensive\Nresource, too?{\b0}
+Dialogue: 1,0:13:33.56,0:13:35.23,Default-2,,0,0,0,,{\b1}It is if you're buying it.{\b0}
+Dialogue: 1,0:13:35.32,0:13:36.28,Default-2,,0,0,0,,{\b1}But don't worry about that.{\b0}
+Dialogue: 1,0:13:36.36,0:13:38.24,Default-2,,0,0,0,,{\b1}I'm also adept\Nat making this at home.{\b0}
+Dialogue: 1,0:13:38.32,0:13:39.99,Default-2,,0,0,0,,{\b1}Your own holy water?{\b0}
+Dialogue: 1,0:13:40.07,0:13:41.99,Default-2,,0,0,0,,{\b1}But how,\Nyou're not even a priest?{\b0}
+Dialogue: 1,0:13:42.07,0:13:43.37,Default-2,,0,0,0,,{\b1}I'm sure you know\Nthe common ways{\b0}
+Dialogue: 1,0:13:43.45,0:13:45.16,Default-2,,0,0,0,,{\b1}of making holy water,\Nbut I create mine{\b0}
+Dialogue: 1,0:13:45.24,0:13:48.00,Default-2,,0,0,0,,{\b1}by purifying the ashes\Nof the undead my party defeats.{\b0}
+Dialogue: 1,0:13:48.08,0:13:50.08,Default-2,,0,0,0,,{\b1}Does that count\Nas a form of alchemy?{\b0}
+Dialogue: 1,0:13:50.16,0:13:52.21,Default-2,,0,0,0,,{\b1}[YUKE] Eh.\NIt's more of a secret recipe.{\b0}
+Dialogue: 1,0:13:52.54,0:13:54.21,Default-2,,0,0,0,,{\b1}The ash we got\Nfrom those dead miners{\b0}
+Dialogue: 1,0:13:54.29,0:13:55.67,Default-2,,0,0,0,,{\b1}was more than enough\Nto replace{\b0}
+Dialogue: 1,0:13:55.75,0:13:57.21,Default-2,,0,0,0,,{\b1}what I'm using right now.{\b0}
+Dialogue: 1,0:13:57.30,0:13:58.59,Default-2,,0,0,0,,{\b1}I had no idea!{\b0}
+Dialogue: 1,0:13:58.67,0:14:00.63,Default-2,,0,0,0,,{\b1}High-ranked adventurers\Nreally operate{\b0}
+Dialogue: 1,0:14:00.72,0:14:02.34,Default-2,,0,0,0,,{\b1}on totally different level!{\b0}
+Dialogue: 1,0:14:02.43,0:14:03.93,Default-2,,0,0,0,,{\b1}I hope that by joining you,{\b0}
+Dialogue: 1,0:14:04.01,0:14:05.35,Default-2,,0,0,0,,{\b1}you can learn\Nsome tricks from me.{\b0}
+Dialogue: 1,0:14:05.43,0:14:08.81,Default-2,,0,0,0,,{\b1}We will! You've got so much\Nto teach us, Mr. Feldio!{\b0}
+Dialogue: 1,0:14:08.89,0:14:10.31,Default-2,,0,0,0,,{\b1}-Hm.\N-[chuckles]{\b0}
+Dialogue: 1,0:14:10.39,0:14:11.81,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:14:11.89,0:14:13.31,Default-2,,0,0,0,,{\b1}[YUKE] After this chamber,\Nwe'll be looking{\b0}
+Dialogue: 1,0:14:13.40,0:14:15.40,Default-2,,0,0,0,,{\b1}for more spots\Nto mine magic ore.{\b0}
+Dialogue: 1,0:14:15.48,0:14:17.36,Default-2,,0,0,0,,{\b1}Let's take a breather\Nand refuel here.{\b0}
+Dialogue: 1,0:14:17.44,0:14:18.69,Default-2,,0,0,0,,{\b1}You girls sit tight.{\b0}
+Dialogue: 1,0:14:18.78,0:14:20.24,Default-2,,0,0,0,,{\b1}I'll whip us up some food.{\b0}
+Dialogue: 1,0:14:20.32,0:14:21.57,Default-2,,0,0,0,,{\b1}[ALL]\NHuh?{\b0}
+Dialogue: 1,0:14:21.65,0:14:23.61,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:14:23.70,0:14:25.03,Default-2,,0,0,0,,{\b1}Oh, wow!\NHow neat!{\b0}
+Dialogue: 1,0:14:25.12,0:14:26.49,Default-2,,0,0,0,,{\b1}It's a Magic Bag!{\b0}
+Dialogue: 1,0:14:27.16,0:14:28.41,Default-2,,0,0,0,,{\b1}[YUKE]\NHave you never seen one?{\b0}
+Dialogue: 1,0:14:28.49,0:14:30.25,Default-2,,0,0,0,,{\b1}I'll admit, it wasn't cheap.{\b0}
+Dialogue: 1,0:14:31.00,0:14:32.66,Default-2,,0,0,0,,{\b1}[RAIN]\NI wanna get one someday.{\b0}
+Dialogue: 1,0:14:32.75,0:14:33.67,Default-2,,0,0,0,,{\b1}[YUKE]\NKeep adventuring,{\b0}
+Dialogue: 1,0:14:33.75,0:14:35.67,Default-2,,0,0,0,,{\b1}and I'm sure\Nthat dream'll come true.{\b0}
+Dialogue: 1,0:14:35.75,0:14:37.38,Default-2,,0,0,0,,{\b1}They're not particularly rare.{\b0}
+Dialogue: 1,0:14:37.46,0:14:38.67,Default-2,,0,0,0,,{\b1}[sizzling]{\b0}
+Dialogue: 1,0:14:38.75,0:14:39.88,Default-2,,0,0,0,,{\b1}Ah!{\b0}
+Dialogue: 1,0:14:39.96,0:14:41.34,Default-2,,0,0,0,,{\b1}-Uh!\N-Looks good!{\b0}
+Dialogue: 1,0:14:41.42,0:14:43.30,Default-2,,0,0,0,,{\b1}Watch.\NYou'll enjoy this.{\b0}
+Dialogue: 1,0:14:43.93,0:14:45.09,Default-2,,0,0,0,,{\b1}[clinks]{\b0}
+Dialogue: 1,0:14:45.18,0:14:47.22,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:14:48.76,0:14:50.27,Default-2,,0,0,0,,{\b1}[ALL]\NAh!{\b0}
+Dialogue: 1,0:14:51.18,0:14:53.31,Default-2,,0,0,0,,{\b1}Hmm.\NThat smells delicious.{\b0}
+Dialogue: 1,0:14:53.39,0:14:55.56,Default-2,,0,0,0,,{\b1}It's serving us\Na seafood-based soup today.{\b0}
+Dialogue: 1,0:14:55.65,0:14:57.48,Default-2,,0,0,0,,{\b1}What is this magic contraption?{\b0}
+Dialogue: 1,0:14:57.56,0:14:59.15,Default-2,,0,0,0,,{\b1}Does it make food?{\b0}
+Dialogue: 1,0:14:59.48,0:15:01.24,Default-2,,0,0,0,,{\b1}It sounds like\Nyou're still completely{\b0}
+Dialogue: 1,0:15:01.32,0:15:02.74,Default-2,,0,0,0,,{\b1}artifact obsessed.{\b0}
+Dialogue: 1,0:15:02.82,0:15:05.95,Default-2,,0,0,0,,{\b1}I found this in the Aureus\NRoyal Castle Ruins Dungeon.{\b0}
+Dialogue: 1,0:15:06.03,0:15:07.82,Default-2,,0,0,0,,{\b1}It's called a Soup Stock.{\b0}
+Dialogue: 1,0:15:07.91,0:15:09.20,Default-2,,0,0,0,,{\b1}I had to repair it,{\b0}
+Dialogue: 1,0:15:09.28,0:15:10.79,Default-2,,0,0,0,,{\b1}which cost me\Nan arm and a leg.{\b0}
+Dialogue: 1,0:15:10.87,0:15:12.45,Default-2,,0,0,0,,{\b1}I think\Nit was worth it though.{\b0}
+Dialogue: 1,0:15:12.75,0:15:14.75,Default-2,,0,0,0,,{\b1}How incredibly interesting!{\b0}
+Dialogue: 1,0:15:14.83,0:15:16.92,Default-2,,0,0,0,,{\b1}I had no idea such\Nartifacts existed.{\b0}
+Dialogue: 1,0:15:17.00,0:15:18.13,Default-2,,0,0,0,,{\b1}[stomach growling]{\b0}
+Dialogue: 1,0:15:18.21,0:15:20.34,Default-2,,0,0,0,,{\b1}Ah. I'll starve\Nif I don't eat soon!{\b0}
+Dialogue: 1,0:15:20.42,0:15:22.42,Default-2,,0,0,0,,{\b1}The smell is driving me crazy!{\b0}
+Dialogue: 1,0:15:22.51,0:15:24.84,Default-2,,0,0,0,,{\b1}You're acting like\Nyou have no manners, Marina.{\b0}
+Dialogue: 1,0:15:24.93,0:15:26.64,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:15:26.97,0:15:28.30,Default-2,,0,0,0,,{\b1}[MARINA]\NI can't believe it!{\b0}
+Dialogue: 1,0:15:28.39,0:15:30.26,Default-2,,0,0,0,,{\b1}We're about to eat\Na gourmet meal{\b0}
+Dialogue: 1,0:15:30.35,0:15:31.77,Default-2,,0,0,0,,{\b1}in the depths of a dungeon!{\b0}
+Dialogue: 1,0:15:31.85,0:15:34.64,Default-2,,0,0,0,,{\b1}Go on. Food's always better\Nif you eat it while it's hot.{\b0}
+Dialogue: 1,0:15:34.73,0:15:36.81,Default-2,,0,0,0,,{\b1}Don't mind if I do, thanks!{\b0}
+Dialogue: 1,0:15:37.15,0:15:38.61,Default-2,,0,0,0,,{\b1}Delicious!{\b0}
+Dialogue: 1,0:15:38.69,0:15:39.94,Default-2,,0,0,0,,{\b1}[slurps]{\b0}
+Dialogue: 1,0:15:40.02,0:15:41.69,Default-2,,0,0,0,,{\b1}That's so yummy.{\b0}
+Dialogue: 1,0:15:41.94,0:15:43.94,Default-2,,0,0,0,,{\b1}[munching]{\b0}
+Dialogue: 1,0:15:46.32,0:15:47.61,Default-2,,0,0,0,,{\b1}The soup warmed me up.{\b0}
+Dialogue: 1,0:15:47.70,0:15:48.78,Default-2,,0,0,0,,{\b1}I feel great now.{\b0}
+Dialogue: 1,0:15:48.87,0:15:51.58,Default-2,,0,0,0,,{\b1}Honestly, it's the best meal\NI've had in a while.{\b0}
+Dialogue: 1,0:15:51.66,0:15:53.20,Default-2,,0,0,0,,{\b1}[munching]{\b0}
+Dialogue: 1,0:15:53.29,0:15:55.58,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:15:56.42,0:15:57.33,Default-2,,0,0,0,,{\b1}Um, Sir?{\b0}
+Dialogue: 1,0:15:57.42,0:15:58.96,Default-2,,0,0,0,,{\b1}Why do I feel\Nas though this food{\b0}
+Dialogue: 1,0:15:59.04,0:16:00.84,Default-2,,0,0,0,,{\b1}has somehow been\Nenhanced with mana.{\b0}
+Dialogue: 1,0:16:00.92,0:16:03.38,Default-2,,0,0,0,,{\b1}You perception\Nis as sharp as ever, Silk.{\b0}
+Dialogue: 1,0:16:03.46,0:16:05.17,Default-2,,0,0,0,,{\b1}[SILK]\NIs this a spell, or...{\b0}
+Dialogue: 1,0:16:05.26,0:16:06.26,Default-2,,0,0,0,,{\b1}[YUKE]\NThink of it this way,{\b0}
+Dialogue: 1,0:16:06.34,0:16:07.63,Default-2,,0,0,0,,{\b1}in the broadest sense,{\b0}
+Dialogue: 1,0:16:07.72,0:16:10.22,Default-2,,0,0,0,,{\b1}cooking is basically\Nanother form of alchemy, right?{\b0}
+Dialogue: 1,0:16:10.30,0:16:11.47,Default-2,,0,0,0,,{\b1}[SILK]\NNo, it isn't.{\b0}
+Dialogue: 1,0:16:11.56,0:16:13.35,Default-2,,0,0,0,,{\b1}Since we'll be mining\Nafter this.{\b0}
+Dialogue: 1,0:16:13.43,0:16:14.85,Default-2,,0,0,0,,{\b1}I packed the food\Nwith extra love{\b0}
+Dialogue: 1,0:16:14.93,0:16:16.27,Default-2,,0,0,0,,{\b1}that should fortify\Nyour strength{\b0}
+Dialogue: 1,0:16:16.35,0:16:18.02,Default-2,,0,0,0,,{\b1}and keep you\Nfrom getting tired.{\b0}
+Dialogue: 1,0:16:18.10,0:16:20.90,Default-2,,0,0,0,,{\b1}Hold on.\NLove is an ingredient?{\b0}
+Dialogue: 1,0:16:20.98,0:16:22.73,Default-2,,0,0,0,,{\b1}And it's also somehow mana?{\b0}
+Dialogue: 1,0:16:22.82,0:16:24.11,Default-2,,0,0,0,,{\b1}-What?\N-Deep breaths.{\b0}
+Dialogue: 1,0:16:24.19,0:16:26.74,Default-2,,0,0,0,,{\b1}Just accept it.\NDon't think too hard.{\b0}
+Dialogue: 1,0:16:26.82,0:16:28.07,Default-2,,0,0,0,,{\b1}Yeah, what she said.{\b0}
+Dialogue: 1,0:16:28.16,0:16:29.41,Default-2,,0,0,0,,{\b1}Keep eating!{\b0}
+Dialogue: 1,0:16:29.49,0:16:30.78,Default-2,,0,0,0,,{\b1}[chomps]{\b0}
+Dialogue: 1,0:16:31.66,0:16:35.37,Default-2,,0,0,0,,{\b1}FOURTH FLOOR{\b0}
+Dialogue: 1,0:16:35.45,0:16:36.58,Default-2,,0,0,0,,{\b1}ROCK LIZARD{\b0}
+Dialogue: 1,0:16:36.66,0:16:38.04,Default-2,,0,0,0,,{\b1}[roars]{\b0}
+Dialogue: 1,0:16:38.12,0:16:39.42,Default-2,,0,0,0,,{\b1}If we beat this big guy,{\b0}
+Dialogue: 1,0:16:39.50,0:16:41.29,Default-2,,0,0,0,,{\b1}we'll have the perfect spot\Nfor mining.{\b0}
+Dialogue: 1,0:16:41.38,0:16:43.38,Default-2,,0,0,0,,{\b1}We'll get loads\Nof magic iron ore.{\b0}
+Dialogue: 1,0:16:44.63,0:16:45.88,Default-2,,0,0,0,,{\b1}[roaring]{\b0}
+Dialogue: 1,0:16:45.96,0:16:46.72,Default-2,,0,0,0,,{\b1}-Slow!\N-[clock ticking]{\b0}
+Dialogue: 1,0:16:46.80,0:16:48.43,Default-2,,0,0,0,,{\b1}SLOW{\b0}
+Dialogue: 1,0:16:48.51,0:16:51.05,Default-2,,0,0,0,,{\b1}It's as if you made time\Ncome to a standstill.{\b0}
+Dialogue: 1,0:16:51.14,0:16:52.30,Default-2,,0,0,0,,{\b1}Here I go!{\b0}
+Dialogue: 1,0:16:52.72,0:16:54.52,Default-2,,0,0,0,,{\b1}Magic Blade!{\b0}
+Dialogue: 1,0:16:54.60,0:16:56.06,Default-2,,0,0,0,,{\b1}[MARINA]\NI feel light again.{\b0}
+Dialogue: 1,0:16:56.14,0:16:57.39,Default-2,,0,0,0,,{\b1}This'll be a breeze!{\b0}
+Dialogue: 1,0:16:57.77,0:16:59.73,Default-2,,0,0,0,,{\b1}[power yell]{\b0}
+Dialogue: 1,0:16:59.81,0:17:01.23,Default-2,,0,0,0,,{\b1}-[thwacks]\N-[grunts]{\b0}
+Dialogue: 1,0:17:02.86,0:17:05.23,Default-2,,0,0,0,,{\b1}[rumbling]{\b0}
+Dialogue: 1,0:17:05.98,0:17:08.78,Default-2,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:17:10.28,0:17:11.37,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:17:11.45,0:17:13.78,Default-2,,0,0,0,,{\b1}I won, but Magic Blade eats up{\b0}
+Dialogue: 1,0:17:13.87,0:17:15.62,Default-2,,0,0,0,,{\b1}lots of strength and mana.{\b0}
+Dialogue: 1,0:17:15.70,0:17:17.25,Default-2,,0,0,0,,{\b1}That's why, most days,{\b0}
+Dialogue: 1,0:17:17.33,0:17:19.41,Default-2,,0,0,0,,{\b1}I can only keep it up\Nfor ten seconds.{\b0}
+Dialogue: 1,0:17:19.50,0:17:21.67,Default-2,,0,0,0,,{\b1}Remember,\Nthe more you use a skill,{\b0}
+Dialogue: 1,0:17:21.75,0:17:23.04,Default-2,,0,0,0,,{\b1}the easier it gets.{\b0}
+Dialogue: 1,0:17:23.13,0:17:24.21,Default-2,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:17:24.29,0:17:25.59,Default-2,,0,0,0,,{\b1}Refresh Mana.{\b0}
+Dialogue: 1,0:17:26.34,0:17:27.55,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:17:27.63,0:17:31.01,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:17:31.09,0:17:31.59,Default-2,,0,0,0,,{\b1}WRECKING PICKAXE{\b0}
+Dialogue: 1,0:17:31.68,0:17:33.55,Default-2,,0,0,0,,{\b1}Well...I'll start digging.{\b0}
+Dialogue: 1,0:17:34.14,0:17:36.14,Default-2,,0,0,0,,{\b1}[clinking]{\b0}
+Dialogue: 1,0:17:36.22,0:17:38.48,Default-2,,0,0,0,,{\b1}You don't have to do this\Non your own, Mr. Feldio.{\b0}
+Dialogue: 1,0:17:38.56,0:17:39.89,Default-2,,0,0,0,,{\b1}-Let us help.\N-How about you two{\b0}
+Dialogue: 1,0:17:39.98,0:17:42.23,Default-2,,0,0,0,,{\b1}gather any ore that\Nfalls down while I mine.{\b0}
+Dialogue: 1,0:17:42.31,0:17:43.61,Default-2,,0,0,0,,{\b1}[SILK]\NWe'll take care of it.{\b0}
+Dialogue: 1,0:17:43.69,0:17:45.36,Default-2,,0,0,0,,{\b1}[clinking]{\b0}
+Dialogue: 1,0:17:45.44,0:17:46.44,Default-2,,0,0,0,,{\b1}[Yuke sighs]{\b0}
+Dialogue: 1,0:17:46.53,0:17:47.94,Default-2,,0,0,0,,{\b1}[YUKE]\NI think that's everything.{\b0}
+Dialogue: 1,0:17:48.03,0:17:49.61,Default-2,,0,0,0,,{\b1}How much ore do we need again?{\b0}
+Dialogue: 1,0:17:50.07,0:17:53.12,Default-2,,0,0,0,,{\b1}Twenty standard ingots,\Nso if I'm counting this right.{\b0}
+Dialogue: 1,0:17:53.20,0:17:55.20,Default-2,,0,0,0,,{\b1}A little bit more\Nand we'll be set.{\b0}
+Dialogue: 1,0:17:55.28,0:17:57.95,Default-2,,0,0,0,,{\b1}Hmm. We'll have to take down\Nanother monster.{\b0}
+Dialogue: 1,0:17:59.58,0:18:00.91,Default-2,,0,0,0,,{\b1}Hey, I've got an idea.{\b0}
+Dialogue: 1,0:18:01.00,0:18:02.71,Default-2,,0,0,0,,{\b1}Why don't we defeat\Nthe boss on this floor{\b0}
+Dialogue: 1,0:18:02.79,0:18:04.33,Default-2,,0,0,0,,{\b1}and head on down\Nto the sixth level?{\b0}
+Dialogue: 1,0:18:04.42,0:18:06.59,Default-2,,0,0,0,,{\b1}-[all gasp]\N-The boss is a Steel Crab,{\b0}
+Dialogue: 1,0:18:06.67,0:18:09.01,Default-2,,0,0,0,,{\b1}better known to adventurers\Nas the "Novice Slayer!"{\b0}
+Dialogue: 1,0:18:09.09,0:18:10.55,Default-2,,0,0,0,,{\b1}It's tougher\Nthan a Rock Lizard,{\b0}
+Dialogue: 1,0:18:10.63,0:18:12.76,Default-2,,0,0,0,,{\b1}so we'd need\Npowerful magic to defeat it.{\b0}
+Dialogue: 1,0:18:12.84,0:18:15.18,Default-2,,0,0,0,,{\b1}I'm not sure\Nmy sword is up to the task.{\b0}
+Dialogue: 1,0:18:15.26,0:18:16.39,Default-2,,0,0,0,,{\b1}Have some faith.{\b0}
+Dialogue: 1,0:18:16.47,0:18:18.68,Default-2,,0,0,0,,{\b1}I'll throw everything\NI've got at this boss crab.{\b0}
+Dialogue: 1,0:18:19.06,0:18:20.77,Default-2,,0,0,0,,{\b1}After all,\NI need to prove exactly{\b0}
+Dialogue: 1,0:18:20.85,0:18:22.69,Default-2,,0,0,0,,{\b1}how useful I can be to you.{\b0}
+Dialogue: 1,0:18:22.77,0:18:23.94,Default-2,,0,0,0,,{\b1}We've clearly seen that{\b0}
+Dialogue: 1,0:18:24.02,0:18:25.73,Default-2,,0,0,0,,{\b1}you make\Nfor a remarkable addition.{\b0}
+Dialogue: 1,0:18:25.81,0:18:27.90,Default-2,,0,0,0,,{\b1}Yeah, she's right.\NWe're blown away!{\b0}
+Dialogue: 1,0:18:27.98,0:18:30.24,Default-2,,0,0,0,,{\b1}-Hmm.\N-Are you now?{\b0}
+Dialogue: 1,0:18:30.32,0:18:31.53,Default-2,,0,0,0,,{\b1}But there's still\Na ton of stuff{\b0}
+Dialogue: 1,0:18:31.61,0:18:32.86,Default-2,,0,0,0,,{\b1}I want to show you.{\b0}
+Dialogue: 1,0:18:33.11,0:18:37.12,Default-2,,0,0,0,,{\b1}FIFTH FLOOR{\b0}
+Dialogue: 1,0:18:37.70,0:18:40.75,Default-2,,0,0,0,,{\b1}The boss is waiting for us\Nbehind these gigantic doors.{\b0}
+Dialogue: 1,0:18:41.00,0:18:42.62,Default-2,,0,0,0,,{\b1}I'm going to fight it\Nby myself.{\b0}
+Dialogue: 1,0:18:42.71,0:18:45.21,Default-2,,0,0,0,,{\b1}What? Are you sure\Nthat's a good choice?{\b0}
+Dialogue: 1,0:18:45.29,0:18:47.17,Default-2,,0,0,0,,{\b1}I told you, I've got this.{\b0}
+Dialogue: 1,0:18:47.25,0:18:47.84,Default-2,,0,0,0,,{\b1}FLOATING AUTOMATIC RECORDING\NARTIFACT CAMERAT{\b0}
+Dialogue: 1,0:18:47.92,0:18:49.17,Default-2,,0,0,0,,{\b1}Uh...{\b0}
+Dialogue: 1,0:18:49.55,0:18:51.59,Default-2,,0,0,0,,{\b1}-[CAMERAT] Came?\N-You brought a Camerat.{\b0}
+Dialogue: 1,0:18:51.92,0:18:53.55,Default-2,,0,0,0,,{\b1}You're going to stream\Nthe fight?{\b0}
+Dialogue: 1,0:18:53.63,0:18:54.84,Default-2,,0,0,0,,{\b1}Nah, I just film it.{\b0}
+Dialogue: 1,0:18:54.93,0:18:56.60,Default-2,,0,0,0,,{\b1}I record\Nall my floor boss battles{\b0}
+Dialogue: 1,0:18:56.68,0:18:58.01,Default-2,,0,0,0,,{\b1}to analyze them later.{\b0}
+Dialogue: 1,0:19:00.06,0:19:01.27,Default-2,,0,0,0,,{\b1}No way, Yuke.{\b0}
+Dialogue: 1,0:19:01.35,0:19:02.94,Default-2,,0,0,0,,{\b1}We should livestream this!{\b0}
+Dialogue: 1,0:19:03.02,0:19:05.52,Default-2,,0,0,0,,{\b1}We can I guess, but why bother?{\b0}
+Dialogue: 1,0:19:05.60,0:19:07.23,Default-2,,0,0,0,,{\b1}'Cause it sounds like fun!{\b0}
+Dialogue: 1,0:19:07.31,0:19:08.65,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:08.73,0:19:09.90,Default-2,,0,0,0,,{\b1}If you say so.{\b0}
+Dialogue: 1,0:19:09.98,0:19:11.49,Default-2,,0,0,0,,{\b1}Crap. I got caught\Nup in the quest{\b0}
+Dialogue: 1,0:19:11.57,0:19:13.57,Default-2,,0,0,0,,{\b1}and never asked\Nwhat your party's name is.{\b0}
+Dialogue: 1,0:19:13.65,0:19:15.49,Default-2,,0,0,0,,{\b1}I'm sure you came up\Nwith something clever.{\b0}
+Dialogue: 1,0:19:15.57,0:19:18.12,Default-2,,0,0,0,,{\b1}I'm embarrassed to admit\Nwe don't have a name.{\b0}
+Dialogue: 1,0:19:18.20,0:19:20.95,Default-2,,0,0,0,,{\b1}We haven't even officially\Nregistered as a party yet.{\b0}
+Dialogue: 1,0:19:21.04,0:19:22.83,Default-2,,0,0,0,,{\b1}Why don't we decide on one now?{\b0}
+Dialogue: 1,0:19:22.91,0:19:24.41,Default-2,,0,0,0,,{\b1}Great, d'you have any ideas?{\b0}
+Dialogue: 1,0:19:24.50,0:19:26.96,Default-2,,0,0,0,,{\b1}Oh, um, off the top\Nof my head, no.{\b0}
+Dialogue: 1,0:19:27.25,0:19:29.25,Default-2,,0,0,0,,{\b1}You seriously haven't\Nthought about names?{\b0}
+Dialogue: 1,0:19:30.55,0:19:31.96,Default-2,,0,0,0,,{\b1}It's Clover!{\b0}
+Dialogue: 1,0:19:32.05,0:19:33.38,Default-2,,0,0,0,,{\b1}Why Clover?{\b0}
+Dialogue: 1,0:19:33.47,0:19:34.63,Default-2,,0,0,0,,{\b1}[MARINA]\NWe have one leaf.{\b0}
+Dialogue: 1,0:19:34.72,0:19:35.80,Default-2,,0,0,0,,{\b1}Two leaves.{\b0}
+Dialogue: 1,0:19:35.88,0:19:37.01,Default-2,,0,0,0,,{\b1}I make three.{\b0}
+Dialogue: 1,0:19:37.09,0:19:39.39,Default-2,,0,0,0,,{\b1}And you're Clover's\Nlucky fourth!{\b0}
+Dialogue: 1,0:19:39.93,0:19:41.52,Default-2,,0,0,0,,{\b1}I'm the lucky one?{\b0}
+Dialogue: 1,0:19:41.60,0:19:43.10,Default-2,,0,0,0,,{\b1}Pretty cool.\NYeah?{\b0}
+Dialogue: 1,0:19:43.18,0:19:45.23,Default-2,,0,0,0,,{\b1}-It's a lovely name.\N-Agreed.{\b0}
+Dialogue: 1,0:19:45.31,0:19:46.65,Default-2,,0,0,0,,{\b1}I think it suits us.{\b0}
+Dialogue: 1,0:19:46.73,0:19:48.90,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:48.98,0:19:50.07,Default-2,,0,0,0,,{\b1}Okay, then.{\b0}
+Dialogue: 1,0:19:50.15,0:19:51.90,Default-2,,0,0,0,,{\b1}When we get back,\Nwe'll register at the Guild{\b0}
+Dialogue: 1,0:19:51.98,0:19:53.40,Default-2,,0,0,0,,{\b1}and make our party official.{\b0}
+Dialogue: 1,0:19:53.49,0:19:55.28,Default-2,,0,0,0,,{\b1}We'll now be known as Clover!{\b0}
+Dialogue: 1,0:19:55.36,0:19:57.70,Default-2,,0,0,0,,{\b1}Heck, yeah!\NLet's go, Clover!{\b0}
+Dialogue: 1,0:19:57.78,0:19:59.28,Default-2,,0,0,0,,{\b1}-Clover it is.\N-Clover it is.{\b0}
+Dialogue: 1,0:19:59.37,0:20:01.12,Default-2,,0,0,0,,{\b1}Even though\NI'm the team's newest member,{\b0}
+Dialogue: 1,0:20:01.20,0:20:02.45,Default-2,,0,0,0,,{\b1}our first livestream\Nis gonna be{\b0}
+Dialogue: 1,0:20:02.54,0:20:03.91,Default-2,,0,0,0,,{\b1}my solo boss fight.{\b0}
+Dialogue: 1,0:20:04.25,0:20:05.37,Default-2,,0,0,0,,{\b1}Are you guys sure?{\b0}
+Dialogue: 1,0:20:05.46,0:20:06.75,Default-2,,0,0,0,,{\b1}I feel kinda bad.{\b0}
+Dialogue: 1,0:20:06.83,0:20:08.83,Default-2,,0,0,0,,{\b1}Wouldn't it be better if our\Nfirst stream was a battle{\b0}
+Dialogue: 1,0:20:08.92,0:20:10.29,Default-2,,0,0,0,,{\b1}that all of us\Nwere involved in?{\b0}
+Dialogue: 1,0:20:10.38,0:20:11.71,Default-2,,0,0,0,,{\b1}-[MARINA] You're good!\N-She's right.{\b0}
+Dialogue: 1,0:20:11.80,0:20:13.26,Default-2,,0,0,0,,{\b1}It's fine with me!{\b0}
+Dialogue: 1,0:20:13.34,0:20:14.80,Default-2,,0,0,0,,{\b1}If you're positive.{\b0}
+Dialogue: 1,0:20:15.22,0:20:16.97,Default-2,,0,0,0,,{\b1}Then...Great Haste!{\b0}
+Dialogue: 1,0:20:17.72,0:20:18.97,Default-2,,0,0,0,,{\b1}Blink Shadow!{\b0}
+Dialogue: 1,0:20:19.05,0:20:20.26,Default-2,,0,0,0,,{\b1}Protector Shield!{\b0}
+Dialogue: 1,0:20:20.35,0:20:23.14,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:23.22,0:20:24.60,Default-2,,0,0,0,,{\b1}Begin the livestream.{\b0}
+Dialogue: 1,0:20:25.73,0:20:27.02,Default-2,,0,0,0,,{\b1}[CAMERAT]\NStarting now.{\b0}
+Dialogue: 1,0:20:27.10,0:20:30.31,Default-2,,0,0,0,,{\b1}[door thuds, rumbling]{\b0}
+Dialogue: 1,0:20:30.40,0:20:32.57,Default-2,,0,0,0,,{\b1}Okay.\NLet's be safe, but have fun.{\b0}
+Dialogue: 1,0:20:32.65,0:20:35.40,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:35.49,0:20:36.78,Default-2,,0,0,0,,{\b1}STEEL CRAB{\b0}
+Dialogue: 1,0:20:36.86,0:20:37.95,Default-2,,0,0,0,,{\b1}[crab growls]{\b0}
+Dialogue: 1,0:20:38.03,0:20:39.20,Default-2,,0,0,0,,{\b1}[clangs]{\b0}
+Dialogue: 1,0:20:39.28,0:20:41.24,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:41.33,0:20:42.91,Default-2,,0,0,0,,{\b1}[clangs]{\b0}
+Dialogue: 1,0:20:44.75,0:20:46.12,Default-2,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:20:47.75,0:20:49.08,Default-2,,0,0,0,,{\b1}Paralyze!{\b0}
+Dialogue: 1,0:20:49.17,0:20:50.29,Default-2,,0,0,0,,{\b1}Slow!\NVenom!{\b0}
+Dialogue: 1,0:20:50.38,0:20:51.96,Default-2,,0,0,0,,{\b1}Collapse!\NBlindness!{\b0}
+Dialogue: 1,0:20:52.04,0:20:56.59,Default-2,,0,0,0,,{\b1}PARALYZE{\b0}
+Dialogue: 1,0:20:56.67,0:20:57.63,Default-2,,0,0,0,,{\b1}Look at that!{\b0}
+Dialogue: 1,0:20:57.72,0:20:59.93,Default-2,,0,0,0,,{\b1}He cast five spells\Nat the same time!{\b0}
+Dialogue: 1,0:21:00.01,0:21:01.64,Default-2,,0,0,0,,{\b1}[crab growls]{\b0}
+Dialogue: 1,0:21:01.72,0:21:02.89,Default-2,,0,0,0,,{\b1}It's no use.{\b0}
+Dialogue: 1,0:21:02.97,0:21:05.02,Default-2,,0,0,0,,{\b1}I made certain\Nyou can't see me.{\b0}
+Dialogue: 1,0:21:05.64,0:21:06.93,Default-2,,0,0,0,,{\b1}Gravity!{\b0}
+Dialogue: 1,0:21:07.02,0:21:07.81,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:07.89,0:21:09.35,Default-2,,0,0,0,,{\b1}GRAVITY{\b0}
+Dialogue: 1,0:21:09.44,0:21:11.65,Default-2,,0,0,0,,{\b1}[rumbling]{\b0}
+Dialogue: 1,0:21:17.90,0:21:20.24,Default-2,,0,0,0,,{\b1}And that's one\NSteel Crab down.{\b0}
+Dialogue: 1,0:21:20.32,0:21:22.28,Default-2,,0,0,0,,{\b1}Thanks to anyone\Nwho watched the fight.{\b0}
+Dialogue: 1,0:21:22.78,0:21:24.41,Default-2,,0,0,0,,{\b1}With that, our stream is over.{\b0}
+Dialogue: 1,0:21:24.99,0:21:26.08,Default-2,,0,0,0,,{\b1}-[chuckles]\N-How'd it look?{\b0}
+Dialogue: 1,0:21:26.16,0:21:27.54,Default-2,,0,0,0,,{\b1}Incredible!{\b0}
+Dialogue: 1,0:21:27.62,0:21:29.08,Default-2,,0,0,0,,{\b1}You're the best, Yuke!{\b0}
+Dialogue: 1,0:21:29.16,0:21:31.75,Default-2,,0,0,0,,{\b1}I never knew it was possible\Nto fight like that!{\b0}
+Dialogue: 1,0:21:31.83,0:21:33.38,Default-2,,0,0,0,,{\b1}I can't believe\Nyou brought down{\b0}
+Dialogue: 1,0:21:33.46,0:21:36.00,Default-2,,0,0,0,,{\b1}the fifth-floor boss\Nusing only weakening magic.{\b0}
+Dialogue: 1,0:21:36.09,0:21:37.05,Default-2,,0,0,0,,{\b1}Amazing.{\b0}
+Dialogue: 1,0:21:37.13,0:21:38.51,Default-2,,0,0,0,,{\b1}You used spells back-to-back.{\b0}
+Dialogue: 1,0:21:38.59,0:21:41.47,Default-2,,0,0,0,,{\b1}Quick casting again,\Nwithout incantations!{\b0}
+Dialogue: 1,0:21:41.55,0:21:42.89,Default-2,,0,0,0,,{\b1}No one can do that.{\b0}
+Dialogue: 1,0:21:42.97,0:21:44.89,Default-2,,0,0,0,,{\b1}At least,\Nno one that I've seen!{\b0}
+Dialogue: 1,0:21:44.97,0:21:45.93,Default-2,,0,0,0,,{\b1}[YUKE]\NYeah.{\b0}
+Dialogue: 1,0:21:46.01,0:21:47.10,Default-2,,0,0,0,,{\b1}[groaning]\NIt's pretty cool, isn't it?{\b0}
+Dialogue: 1,0:21:47.18,0:21:49.43,Default-2,,0,0,0,,{\b1}[MARINA] No!\NIt was legendary.{\b0}
+Dialogue: 1,0:21:49.52,0:21:50.60,Default-2,,0,0,0,,{\b1}Uh, Marina, I think{\b0}
+Dialogue: 1,0:21:50.69,0:21:52.15,Default-2,,0,0,0,,{\b1}you're hurting\Nour newest member.{\b0}
+Dialogue: 1,0:21:52.23,0:21:54.19,Default-2,,0,0,0,,{\b1}Oops!\NSorry 'bout that, Yuke.{\b0}
+Dialogue: 1,0:21:54.27,0:21:55.44,Default-2,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:21:55.52,0:21:58.11,Default-2,,0,0,0,,{\b1}[YUKE] A boss crab of this size\Nshould fetch a high price.{\b0}
+Dialogue: 1,0:21:58.49,0:22:00.82,Default-2,,0,0,0,,{\b1}We'll let the Guild deal\Nwith breaking it down for us.{\b0}
+Dialogue: 1,0:22:01.15,0:22:03.28,Default-2,,0,0,0,,{\b1}Till then.\NI'll store it in here.{\b0}
+Dialogue: 1,0:22:03.37,0:22:05.49,Default-2,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:22:05.91,0:22:06.99,Default-2,,0,0,0,,{\b1}The bag can do that?{\b0}
+Dialogue: 1,0:22:07.08,0:22:08.33,Default-2,,0,0,0,,{\b1}How useful!{\b0}
+Dialogue: 1,0:22:08.41,0:22:10.12,Default-2,,0,0,0,,{\b1}I feel a little conflicted.{\b0}
+Dialogue: 1,0:22:10.21,0:22:12.37,Default-2,,0,0,0,,{\b1}We can't rely on you\Nto handle everything.{\b0}
+Dialogue: 1,0:22:12.46,0:22:13.38,Default-2,,0,0,0,,{\b1}You won't.{\b0}
+Dialogue: 1,0:22:13.46,0:22:16.50,Default-2,,0,0,0,,{\b1}Whatever our next quest is,\Nwe'll fight as one.{\b0}
+Dialogue: 1,0:22:16.59,0:22:18.84,Default-2,,0,0,0,,{\b1}Not every job\Nwe take will be this simple.{\b0}
+Dialogue: 1,0:22:18.92,0:22:21.63,Default-2,,0,0,0,,{\b1}Great, I look\Nforward to it, Mr. Feldio.{\b0}
+Dialogue: 1,0:22:22.01,0:22:22.93,Default-2,,0,0,0,,{\b1}Now.{\b0}
+Dialogue: 1,0:22:23.01,0:22:24.47,Default-2,,0,0,0,,{\b1}Ready to see what we got?{\b0}
+Dialogue: 1,0:22:24.55,0:22:26.18,Default-2,,0,0,0,,{\b1}[MARINA]\NA reward chest!{\b0}
+Dialogue: 1,0:22:26.68,0:22:28.93,Default-2,,0,0,0,,{\b1}I wonder\Nwhat treasure is inside!{\b0}
+Dialogue: 1,0:22:29.02,0:22:30.89,Default-2,,0,0,0,,{\b1}Come on.\NWe'll see together.{\b0}
+Dialogue: 1,0:22:31.35,0:22:32.81,Default-2,,0,0,0,,{\b1}Ready, open!{\b0}
+Dialogue: 1,0:22:33.35,0:22:34.52,Default-2,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:22:35.40,0:22:36.36,Default-2,,0,0,0,,{\b1}So pretty.{\b0}
+Dialogue: 1,0:22:36.44,0:22:39.44,Default-2,,0,0,0,,{\b1}And with this chest,\NClover's first quest is over.{\b0}
+Dialogue: 1,0:22:39.53,0:22:41.15,Default-2,,0,0,0,,{\b1}I'm so excited!{\b0}
+Dialogue: 1,0:22:41.24,0:22:42.70,Default-2,,0,0,0,,{\b1}We have to celebrate!{\b0}
+Dialogue: 1,0:22:42.78,0:22:43.99,Default-2,,0,0,0,,{\b1}[RAIN] Good idea!\NI'm in!{\b0}
+Dialogue: 1,0:22:44.07,0:22:45.12,Default-2,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:22:45.20,0:22:46.20,Default-2,,0,0,0,,{\b1}[CAMERAT]\NNext time,{\b0}
+Dialogue: 1,0:22:46.28,0:22:48.54,Default-2,,0,0,0,,{\b1}"The Forest\NWhere a Magic Beast Dwells."{\b0}
+Dialogue: 1,0:22:48.62,0:22:49.91,Default-2,,0,0,0,,{\b1}THE FOREST\NWHERE A MAGIC BEAST DWELLS{\b0}
+
+ 

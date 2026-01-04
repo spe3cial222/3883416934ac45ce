@@ -1,0 +1,89 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:49.44,0:00:51.78,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&H15FFF2&\pos(560.11,330.588)\bord1\fade(300,1)\3c&H588C91&\4c&H588C91&}Enhanced \NStamina
+Dialogue: 0,0:00:49.94,0:00:51.78,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H3100E6&\bord1\fade(300,1)\shad1\3c&H874D7E&\4c&H874D7E&\pos(335.889,301.47)\frz10.41}Enhanced\N Arm Strength
+Dialogue: 0,0:00:50.44,0:00:51.78,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(300,1)\3c&HBE8F26&\shad1\4c&HBE8F26&\frz19.96\pos(143.448,324.412)}Enhanced\NLeg Strength
+Dialogue: 0,0:00:58.07,0:00:59.45,sign_generic,Text,0000,0000,0000,,{\b1\bord1\shad2\3c&H9480D1&\4c&H9480D1&\c&H4EFFEC&\frz5.825\pos(548.635,335.883)}Scroll of \NLight Shield
+Dialogue: 0,0:01:12.96,0:01:14.47,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(400,1)\3c&HBE8F26&\shad1\4c&HBE8F26&\frz25.72\pos(560.993,278.53)}Enchant\N Weapon
+Dialogue: 0,0:01:12.96,0:01:14.47,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H519EDA&\bord1\fade(400,1)\3c&H9E80AE&\shad1\4c&H9E80AE&\frz19.96\pos(147.862,312.941)}Flame\N Scratch
+Dialogue: 0,0:01:58.68,0:02:02.18,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an7\pos(185.821,226.47)\3c&HE8E8E8&}Red Mage / Alchemist \N{\fs24}Yuke \h\h\h\h{\fs20}Score: B-rank
+Dialogue: 0,0:02:03.43,0:02:06.43,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an7\3c&HE8E8E8&\pos(139.918,228.235)}Leader of Thunder Pike \NKnight \h\h\h\h{\fs24}Simon \h\h\h{\fs20}Score: A-rank
+Dialogue: 0,0:02:22.70,0:02:28.21,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an7\pos(185.821,226.47)\3c&HE8E8E8&}Warrior\N{\fs24}Barry \h\h\h{\fs20}Score: A-rank
+Dialogue: 0,0:02:32.96,0:02:41.47,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an7\3c&HE8E8E8&\pos(174.345,225.588)}Witch \N{\fs24}Jamie \h\h\h{\fs20}Score: A-rank
+Dialogue: 0,0:02:41.47,0:02:46.85,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an7\3c&HE8E8E8&\pos(190.235,227.352)}Priestess \N{\fs24}Camilla \h\h\h{\fs20}Score: A-rank
+Dialogue: 0,0:03:58.13,0:04:05.09,sign_generic,Title,0000,0000,0000,,{\an8\b1\fnGeorgia\fs18\blur2\bord1.5\c&H331F18&\3c&HCBCBCB&}I Left My A-Rank Party to Help My Former \NStudents Reach the Dungeon Depths
+Dialogue: 0,0:05:19.96,0:05:23.96,sign_generic,Text,0000,0000,0000,,{\fade(450,1)\fs13\b1\bord1.5\pos(251.145,305)}The Adventure City
+Dialogue: 0,0:05:19.96,0:05:23.96,sign_generic,Text,0000,0000,0000,,{\fade(450,1)\fs30\b1\bord1.5\pos(372.082,298.824)}Finis
+Dialogue: 0,0:05:24.97,0:05:31.06,sign_generic,Title,0000,0000,0000,,{\fs13\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\pos(380.028,305)}Episode 1:
+Dialogue: 0,0:05:24.97,0:05:31.06,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\pos(489.49,297.941)}Clover Is Born
+Dialogue: 0,0:05:40.98,0:05:43.73,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an7\3c&HE8E8E8&\pos(222.056,280.089)}Receptionist\h\h {\fs24}Mamar
+Dialogue: 0,0:06:03.25,0:06:10.51,sign_generic,Text,0000,0000,0000,,{\an9\fs12\bord1.5\c&HD2DDE5&\3c&H303030&\pos(630,10.663)}Name: Yuke Feldio \N\NAge: 20 \N\NSex: Male \N\NJob: Red Mage / Alchemist \N\NAdventurer Reputation: B-rank \N\NTalents, Special Notes: \NCan enhance, weaken, and use\N items to support partymates. \NCan act as middle guard.\N Can film and edit streams.
+Dialogue: 0,0:06:26.40,0:06:29.99,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an7\3c&HE8E8E8&\pos(220.724,274.117)}Sword Mage \h\h\h{\fs24}Marina
+Dialogue: 0,0:06:50.76,0:06:56.01,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an85\3c&HE8E8E8&\pos(325,298.862)}Ranger / Elemental \h\h\h{\fs24}Silk
+Dialogue: 0,0:07:02.15,0:07:05.02,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\pos(302,274.999)}Priestess / Mage\h\h\h {\fs24}Rain
+Dialogue: 0,0:08:17.89,0:08:21.39,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs17\an7\3c&HE8E8E8&\pos(158.455,277.646)}Paintal Abandoned Mine Dungeon
+Dialogue: 0,0:09:10.73,0:09:14.99,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an7\3c&HE8E8E8&\fs30\pos(201.711,265.294)}Detecting Lantern
+Dialogue: 0,0:10:17.97,0:10:20.97,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\fs30\pos(320,263.529)}Bogles
+Dialogue: 0,0:10:30.69,0:10:32.44,sign_generic,Text,0000,0000,0000,,{\b1\bord1\shad1\c&H15FFF2&\fade(300,1)\3c&H588C91&\4c&H588C91&\pos(409.158,325.294)\fs17}Enhanced Stamina
+Dialogue: 0,0:10:30.69,0:10:32.44,sign_generic,Text,0000,0000,0000,,{\b1\bord1\c&H3100E6&\fade(300,1)\shad1\3c&H874D7E&\4c&H874D7E&\frz4.132\pos(143.447,246.764)\fs17}Enhanced\N Arm Strength
+Dialogue: 0,0:10:30.69,0:10:32.44,sign_generic,Text,0000,0000,0000,,{\b1\bord1\c&HFFFF42&\fade(300,1)\3c&HBE8F26&\shad1\4c&HBE8F26&\frz2.761\pos(510.675,248.529)\fs17}Enhanced\N Leg Strength
+Dialogue: 0,0:10:34.94,0:10:36.19,sign_generic,Text,0000,0000,0000,,{\b1\bord1\shad1\c&H15FFF2&\fade(300,1)\3c&H588C91&\4c&H588C91&\pos(94.896,277.647)\frz2.801}Snare
+Dialogue: 0,0:11:46.47,0:11:49.98,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\fs24\pos(320,269.705)}Second Floor
+Dialogue: 0,0:12:00.86,0:12:03.49,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\fs24\pos(320,254.456)}Dead Miners
+Dialogue: 0,0:12:16.63,0:12:18.80,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HEFC89A&\fs15\bord1\fade(300,1)\3c&H588C91&\4c&H588C91&\pos(530.096,167.353)}Protection
+Dialogue: 0,0:12:17.38,0:12:19.00,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HECF7E4&\bord1\fade(300,1)\3c&H2D4ECC&\4c&H161CA2&\fs15\pos(131.972,310.294)\frz16.84}Little \NBlessing
+Dialogue: 0,0:12:50.33,0:12:51.83,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HCE00D2&\bord1\fs15\fade(300,1)\3c&H7B5975&\4c&H6F5E77&\pos(212.308,344.822)}Refresh\N Mana
+Dialogue: 0,0:15:05.09,0:15:07.84,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\fs\pos(320,254.706)}Soup Stock
+Dialogue: 0,0:16:31.67,0:16:35.43,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\fs25\pos(320,269.705)}Fourth Floor
+Dialogue: 0,0:16:35.43,0:16:37.93,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\fs20\pos(320,257.352)}Rock Lizard
+Dialogue: 0,0:16:46.81,0:16:48.31,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HA8FF43&\bord1\fade(300,1)\3c&H87C56D&\4c&H75996C&\pos(553.048,205.294)}Slow
+Dialogue: 0,0:17:31.07,0:17:33.69,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\fs20\pos(320,255.587)}Wrecking Pickaxe
+Dialogue: 0,0:18:33.13,0:18:37.13,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\fs29\pos(324.414,10.294)}Fifth Floor
+Dialogue: 0,0:18:47.27,0:18:49.89,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\fs17\pos(320,238)}Floating Automatic Recording Artifact \N{\fs24}Camerat
+Dialogue: 0,0:20:21.61,0:20:22.86,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HEFC31E&\bord1\fade(300,1)\3c&H588C91&\4c&H588C91&\pos(546.869,335)}Blink \NShadow
+Dialogue: 0,0:20:21.61,0:20:22.86,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HF3EFFE&\bord1\fade(300,1)\3c&HA18DDC&\4c&H7E62C7&\fs15\pos(445.351,225.588)}Protector\N Shield
+Dialogue: 0,0:20:21.61,0:20:22.86,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&H0CFF32&\bord1\fade(300,1)\3c&H588C91&\4c&H588C91&\pos(97.545,287.941)}Great \NHaste
+Dialogue: 0,0:20:35.50,0:20:39.13,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\an8\3c&HE8E8E8&\fs25\pos(320,252.058)}Steel Crab
+Dialogue: 0,0:20:52.06,0:20:56.56,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HB106DD&\bord1\fade(300,1)\3c&HDA69C0&\4c&HC755A6&\fs15\pos(553.931,164.706)}Paralyze
+Dialogue: 0,0:20:52.56,0:20:56.56,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&H47E264&\bord1\fade(300,1)\3c&H53513D&\4c&H54493E&\frz17.67\pos(195.531,167.353)}Slow
+Dialogue: 0,0:20:53.06,0:20:56.56,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HE23FB2&\bord1\fade(300,1)\3c&HC4AA81&\4c&HCB9F8C&\pos(463.889,315.588)}Venom
+Dialogue: 0,0:20:53.56,0:20:56.56,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HE8A71B&\bord1\fade(300,1)\3c&H97BD7E&\4c&H829B5C&\pos(80.772,311.176)}Collapse
+Dialogue: 0,0:20:54.06,0:20:56.56,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&H90FAFB&\bord1\fade(300,1)\3c&HAF6EA3&\fs15\4c&HB36AA0&\pos(338.538,210.588)\frz350.6}Blindness
+Dialogue: 0,0:21:07.74,0:21:09.33,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HDA00DB&\bord1\fade(800,1)\3c&HC8B4C0&\4c&HC1BFBB&\pos(549.517,305)}Gravity
+Dialogue: 0,0:22:44.96,0:22:49.97,sign_generic,Title,0000,0000,0000,,{\pos(320,150.588)\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&}The Forest Where a Magic Beast Dwells
+
+ 
